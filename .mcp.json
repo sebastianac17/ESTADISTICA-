@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "muapi": {
+      "type": "stdio",
+      "command": "muapi",
+      "args": [
+        "mcp",
+        "serve"
+      ],
+      "env": {
+        "MUAPI_API_KEY": "${MUAPI_API_KEY}"
+      }
+    }
+  }
+}
