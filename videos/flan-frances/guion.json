@@ -1,0 +1,15 @@
+{
+  "titulo": "La historia del flan francés",
+  "voz": "em_alex",
+  "lineas": [
+    {"id": "L1", "texto": "Este postre tiene casi dos mil años de historia... y su nombre significa pastel plano."},
+    {"id": "L2", "texto": "Todo empezó en la antigua Roma: huevos, leche y miel, cocidos a fuego lento hasta cuajar."},
+    {"id": "L3", "texto": "En la Edad Media, los franceses lo llamaron flaon, del franco flado: pastel plano."},
+    {"id": "L4", "texto": "En el siglo catorce, Taillevent, el cocinero del rey, ya escribía flanes para Cuaresma, cuando la carne estaba prohibida."},
+    {"id": "L5", "texto": "Y en 1815, Antoine Carême, el pastelero de reyes, lo describe como flan parisino."},
+    {"id": "L6", "texto": "La fórmula: masa quebrada, leche, huevo, azúcar, vainilla y almidón, horneado hasta que la superficie se dora."},
+    {"id": "L7", "texto": "Hoy es la estrella de las panaderías de París, y hay rankings para encontrar el mejor."},
+    {"id": "L8", "texto": "¿Ya lo probaste? Sígueme para más historia de la comida."}
+  ],
+  "pronunciacion": {"Taillevent,": "Taiván,", "Carême,": "Carém,", "1815,": "mil ochocientos quince,", "flaon,": "fla-ón,", "rankings": "ránkins"}
+}
