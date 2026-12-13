@@ -1,0 +1,201 @@
+{
+ "fps": 30,
+ "total": 815,
+ "escenas": [
+  {
+   "id": "A_hook",
+   "inicio": 0,
+   "duracion": 96,
+   "voz": [
+    {
+     "texto": "¿Tu cliente todavía te busca en Google?",
+     "inicio": 8,
+     "frames": 65
+    }
+   ],
+   "subs": [
+    {
+     "texto": "¿Tu cliente",
+     "inicio": 8,
+     "fin": 27
+    },
+    {
+     "texto": "todavía te busca",
+     "inicio": 27,
+     "fin": 55
+    },
+    {
+     "texto": "en Google?",
+     "inicio": 55,
+     "fin": 73
+    }
+   ]
+  },
+  {
+   "id": "B_video",
+   "inicio": 96,
+   "duracion": 105,
+   "voz": [
+    {
+     "texto": "Cada vez más personas buscan en video.",
+     "inicio": 102,
+     "frames": 69
+    }
+   ],
+   "subs": [
+    {
+     "texto": "Cada vez más",
+     "inicio": 102,
+     "fin": 125
+    },
+    {
+     "texto": "personas buscan",
+     "inicio": 125,
+     "fin": 153
+    },
+    {
+     "texto": "en VIDEO.",
+     "inicio": 153,
+     "fin": 171
+    }
+   ]
+  },
+  {
+   "id": "C_dato",
+   "inicio": 201,
+   "duracion": 295,
+   "voz": [
+    {
+     "texto": "En dos mil veintiséis, el cuarenta y nueve por ciento de los consumidores usó TikTok como buscador.",
+     "inicio": 207,
+     "frames": 169
+    },
+    {
+     "texto": "En dos mil veinticuatro era el cuarenta y uno.",
+     "inicio": 385,
+     "frames": 80
+    }
+   ],
+   "subs": [
+    {
+     "texto": "En 2026,",
+     "inicio": 207,
+     "fin": 232
+    },
+    {
+     "texto": "el 49 %",
+     "inicio": 232,
+     "fin": 255
+    },
+    {
+     "texto": "de los consumidores",
+     "inicio": 255,
+     "fin": 316
+    },
+    {
+     "texto": "usó TikTok",
+     "inicio": 316,
+     "fin": 349
+    },
+    {
+     "texto": "como buscador.",
+     "inicio": 349,
+     "fin": 403
+    },
+    {
+     "texto": "En 2024",
+     "inicio": 403,
+     "fin": 426
+    },
+    {
+     "texto": "era el 41 %.",
+     "inicio": 426,
+     "fin": 465
+    }
+   ]
+  },
+  {
+   "id": "D_razon",
+   "inicio": 496,
+   "duracion": 120,
+   "voz": [
+    {
+     "texto": "¿La razón principal? El formato de video corto.",
+     "inicio": 502,
+     "frames": 82
+    }
+   ],
+   "subs": [
+    {
+     "texto": "¿La razón",
+     "inicio": 502,
+     "fin": 518
+    },
+    {
+     "texto": "principal?",
+     "inicio": 518,
+     "fin": 537
+    },
+    {
+     "texto": "El formato",
+     "inicio": 537,
+     "fin": 556
+    },
+    {
+     "texto": "de video corto.",
+     "inicio": 556,
+     "fin": 584
+    }
+   ]
+  },
+  {
+   "id": "E_payoff",
+   "inicio": 616,
+   "duracion": 199,
+   "voz": [
+    {
+     "texto": "Si tu marca no aparece en video, no aparece en la búsqueda.",
+     "inicio": 622,
+     "frames": 94
+    },
+    {
+     "texto": "¿Tu marca ya está ahí?",
+     "inicio": 725,
+     "frames": 41
+    }
+   ],
+   "subs": [
+    {
+     "texto": "Si tu marca",
+     "inicio": 622,
+     "fin": 641
+    },
+    {
+     "texto": "no aparece en video,",
+     "inicio": 641,
+     "fin": 676
+    },
+    {
+     "texto": "no aparece",
+     "inicio": 676,
+     "fin": 693
+    },
+    {
+     "texto": "en la búsqueda.",
+     "inicio": 693,
+     "fin": 729
+    },
+    {
+     "texto": "¿Tu marca",
+     "inicio": 729,
+     "fin": 744
+    },
+    {
+     "texto": "ya está ahí?",
+     "inicio": 744,
+     "fin": 766
+    }
+   ]
+  }
+ ]
+}

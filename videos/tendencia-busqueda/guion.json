@@ -1,0 +1,18 @@
+{
+  "titulo": "La búsqueda ya no empieza en Google",
+  "fps": 30,
+  "voz_kokoro": "em_alex",
+  "escenas": [
+    {"id": "A_hook",   "min": 96,  "pad": 10, "voz": ["¿Tu cliente todavía te busca en Google?"],
+     "sub": ["¿Tu cliente", "todavía te busca", "en Google?"]},
+    {"id": "B_video",  "min": 105, "pad": 12, "voz": ["Cada vez más personas buscan en video."],
+     "sub": ["Cada vez más", "personas buscan", "en VIDEO."]},
+    {"id": "C_dato",   "min": 230, "pad": 22, "voz": ["En dos mil veintiséis, el cuarenta y nueve por ciento de los consumidores usó TikTok como buscador.", "En dos mil veinticuatro era el cuarenta y uno."],
+     "sub": ["En 2026,", "el 49 %", "de los consumidores", "usó TikTok", "como buscador.", "En 2024", "era el 41 %."]},
+    {"id": "D_razon",  "min": 120, "pad": 12, "voz": ["¿La razón principal? El formato de video corto."],
+     "sub": ["¿La razón", "principal?", "El formato", "de video corto."]},
+    {"id": "E_payoff", "min": 180, "pad": 40, "voz": ["Si tu marca no aparece en video, no aparece en la búsqueda.", "¿Tu marca ya está ahí?"],
+     "sub": ["Si tu marca", "no aparece en video,", "no aparece", "en la búsqueda.", "¿Tu marca", "ya está ahí?"]}
+  ],
+  "fuente": "Adobe Express, encuesta a consumidores 2026"
+}
