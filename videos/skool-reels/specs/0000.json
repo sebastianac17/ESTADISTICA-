@@ -1,0 +1,27 @@
+{
+ "id": "0000",
+ "modulo": "Anuncios",
+ "tema": "Qué son las campañas CBO (presupuesto Advantage+ de campaña)",
+ "angulo": "dolor",
+ "voz": "em_alex",
+ "titulo": { "kicker": "ANUNCIOS EN META", "main": "¿Qué es CBO?" },
+ "destacar": ["CBO", "Meta", "dinero", "presupuesto", "escalar", "barato", "Skool", "únete"],
+ "pronunciacion": { "CBO": "ce be o", "ABO": "a be o", "Ads": "ads", "Skool": "skul", "Advantage+": "advántech plus" },
+ "lineas": [
+  { "texto": "¿Estás quemando dinero en Meta Ads y no sabes por qué?",
+    "escena": { "tipo": "icono", "icono": "telefono", "titulo": "Tu anuncio" } },
+  { "texto": "El error típico: repartir el presupuesto a mano entre tus públicos, y rezar.",
+    "escena": { "tipo": "icono", "icono": "moneda", "etiquetas": ["$10", "$10", "$10"] },
+    "chip": { "big": "Presupuesto a mano", "small": "el error más caro" } },
+  { "texto": "Con CBO pones un solo presupuesto en la campaña, y Meta lo reparte por ti.",
+    "escena": { "tipo": "flujo", "forma": "arbol", "nodos": ["Presupuesto", "Público A", "Público B", "Público C"], "iconos": ["moneda", "usuarios", "usuarios", "usuarios"], "reparto": [60, 25, 15] },
+    "chip": { "big": "CBO", "small": "presupuesto Advantage+ de campaña" } },
+  { "texto": "El algoritmo mueve el dinero en tiempo real hacia el público que consigue resultados más baratos.",
+    "escena": { "tipo": "barras", "barras": [{ "t": "Público A", "v": 120 }, { "t": "Público B", "v": 48 }, { "t": "Público C", "v": 22 }], "unidad": "" },
+    "chip": { "big": "Más resultados", "small": "por el mismo dinero" } },
+  { "texto": "¿Cuándo usarla? Si apenas estás probando, ABO te da control. Si ya tienes ganadores, CBO te ayuda a escalar.",
+    "escena": { "tipo": "comparacion", "izq": { "icono": "diana", "t": "ABO · probar" }, "der": { "icono": "cohete", "t": "CBO · escalar" }, "ganador": "der" } },
+  { "texto": "En mi comunidad de Skool te enseño a montar campañas CBO paso a paso, con plantillas y casos reales. Únete hoy, el link está en la bio.",
+    "escena": { "tipo": "cta" } }
+ ]
+}

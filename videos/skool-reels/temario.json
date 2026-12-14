@@ -1,0 +1,112 @@
+{
+  "comunidad": {
+    "nombre": "Mi Comunidad",
+    "plataforma": "Skool",
+    "cta_big": "ÚNETE HOY",
+    "cta_small": "Comunidad en Skool · link en la bio",
+    "nota": "Cambia 'nombre' y 'cta_small' por el nombre real y el texto/enlace de tu comunidad."
+  },
+  "modulos": [
+    {"id": "anuncios", "nombre": "Anuncios", "temas": [
+      "Qué son las campañas CBO (presupuesto Advantage+ de campaña)",
+      "Qué son las campañas ABO (presupuesto por conjunto de anuncios)",
+      "Qué son los públicos personalizados",
+      "Qué son los públicos similares (lookalike)",
+      "Estructura de Meta Ads: campaña, conjunto y anuncio",
+      "El píxel de Meta y la API de conversiones",
+      "Campañas Advantage+ de ventas",
+      "Cómo testear creativos sin quemar presupuesto",
+      "Métricas clave: CTR, CPM, CPA y ROAS",
+      "Retargeting: volver a impactar a quien ya te vio",
+      "Escalado vertical vs horizontal",
+      "Anuncios UGC: por qué convierten",
+      "El hook: los primeros 3 segundos del anuncio",
+      "Objetivos de campaña: cuál elegir",
+      "Google Ads de búsqueda: intención de compra",
+      "TikTok Ads: cómo funciona la subasta"
+    ]},
+    {"id": "automatizaciones", "nombre": "Automatizaciones", "temas": [
+      "Qué es un webhook",
+      "n8n vs Make vs Zapier",
+      "Automatizar WhatsApp para responder leads",
+      "Triggers y acciones: la lógica de toda automatización",
+      "CRM: seguimiento automático de prospectos",
+      "Automatizar email marketing con secuencias",
+      "Agentes de IA dentro de tus automatizaciones",
+      "Conectar formularios con Google Sheets",
+      "Qué es una API y cómo la usan las automatizaciones",
+      "Lead scoring automático",
+      "Automatizar la publicación de contenido",
+      "Chatbots que venden 24/7"
+    ]},
+    {"id": "web", "nombre": "Web", "temas": [
+      "Qué es una landing page que convierte",
+      "Embudos de venta: de visitante a cliente",
+      "Dominio y hosting explicados fácil",
+      "Estructura de una página de ventas",
+      "Velocidad web: por qué pierdes ventas",
+      "SEO básico para aparecer en Google",
+      "WordPress vs constructores no-code",
+      "Formularios de captación de leads",
+      "A/B testing en tu web",
+      "Instalar el píxel en tu web",
+      "Checkout: reducir el abandono de carrito"
+    ]},
+    {"id": "programacion", "nombre": "Programación", "temas": [
+      "Qué es una API",
+      "Frontend vs backend",
+      "HTML, CSS y JavaScript en 30 segundos",
+      "Python para automatizar tareas",
+      "Qué es una base de datos",
+      "Git y GitHub: guardar versiones de tu código",
+      "Qué es JSON",
+      "Vibe coding: programar hablando con IA",
+      "Qué es hacer deploy",
+      "Qué es React"
+    ]},
+    {"id": "ia", "nombre": "Inteligencia Artificial", "temas": [
+      "Qué es un LLM",
+      "Tokens y ventana de contexto",
+      "Qué es un agente de IA",
+      "Qué es RAG: IA con tus propios datos",
+      "IA para crear anuncios",
+      "IA generativa de imagen y video",
+      "Qué es MCP: conectar la IA a tus herramientas",
+      "Alucinaciones: cuando la IA inventa",
+      "IA multimodal: texto, imagen y voz",
+      "Fine-tuning vs buen prompting"
+    ]},
+    {"id": "skills", "nombre": "Skills", "temas": [
+      "Qué es una skill de Claude",
+      "Cómo se instala una skill",
+      "Skills vs prompts: la diferencia",
+      "Crear tu propia skill",
+      "Skills para marketing",
+      "Skills para crear videos",
+      "Plugins y conectores de Claude",
+      "Automatizar tareas con Claude Code"
+    ]},
+    {"id": "prompts", "nombre": "Prompts", "temas": [
+      "La estructura de un buen prompt",
+      "Rol, contexto, tarea y formato",
+      "Few-shot: enseñar con ejemplos",
+      "Prompts para escribir anuncios",
+      "Prompts para generar imágenes",
+      "Iterar un prompt hasta que funcione",
+      "Plantillas de prompts reutilizables",
+      "Los 5 errores más comunes al escribir prompts"
+    ]}
+  ],
+  "angulos": [
+    {"id": "dolor", "guia": "Abre con el problema/dolor que sufre quien no domina el tema y presenta el concepto como la solución."},
+    {"id": "curiosidad", "guia": "Abre con un dato o pregunta sorprendente que genere curiosidad y explica el concepto paso a paso."},
+    {"id": "error", "guia": "Abre con el error más común que comete la gente con este tema y muestra cómo hacerlo bien."},
+    {"id": "comparacion", "guia": "Contrasta 'cómo lo hace un principiante vs un profesional' usando el concepto."},
+    {"id": "resultado", "guia": "Abre con el resultado/beneficio concreto (tiempo, dinero, clientes) que se obtiene al dominarlo, sin prometer cifras inventadas."},
+    {"id": "mito", "guia": "Desmiente un mito popular del tema y explica la realidad."},
+    {"id": "tutorial", "guia": "Formato 'en 3 pasos': explica el concepto como mini tutorial accionable."},
+    {"id": "tendencia", "guia": "Encuádralo como tendencia actual: por qué todos están hablando de esto ahora y quién se queda atrás."},
+    {"id": "costo", "guia": "Muestra el costo de NO saberlo (dinero perdido, tiempo, oportunidades) y cómo la comunidad lo evita."},
+    {"id": "antes_despues", "guia": "Estructura antes/después: situación sin el concepto vs con el concepto aplicado."}
+  ]
+}
