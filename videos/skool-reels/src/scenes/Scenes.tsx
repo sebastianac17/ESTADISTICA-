@@ -5,7 +5,7 @@ import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment
 import { RoundedBoxGeometry } from "three/examples/jsm/geometries/RoundedBoxGeometry.js";
 import { clamp, prog, easeOut, easeInOut, lerp, mulberry32, noise1, springA } from "../lib/core";
 import * as TX from "../lib/textures";
-import { Icon, Label, Glow, P, textTex } from "./Icons";
+import { Icon, Label, Glow, P, textTex, MARCA } from "./Icons";
 
 type V3 = [number, number, number];
 export type Escena = { tipo: string; [k: string]: any };
@@ -28,22 +28,32 @@ const Bokeh: React.FC<{ t: number; n?: number; seed?: number; col?: string }> = 
   return <group>{pts.map(([x, y, z, s, ph], i) => <sprite key={i} position={[x + noise1(t * 0.2 + ph, i) * 0.3, y, z]} scale={[s, s, 1]}>
     <spriteMaterial map={TX.glowTex()} color={i % 3 ? col : P.cyan} transparent opacity={0.2 + 0.1 * Math.sin(t * 0.7 + ph)} depthWrite={false} blending={THREE.AdditiveBlending} toneMapped={false} /></sprite>)}</group>;
 };
-const STUDIO = () => TX.gradTex("studio", [[0, "#22346a"], [0.55, "#0d1430"], [1, "#04060f"]], true);
-const BLUEPRINT = () => TX.gradTex("bp", [[0, "#13306b"], [0.6, "#0a1a40"], [1, "#030816"]], true);
+const STUDIO = () => TX.gradTex("studio2" + P.navy2, [[0, P.navy2], [0.35, P.navy], [0.75, "#070b1d"], [1, "#020309"]], true);
+const BLUEPRINT = () => TX.gradTex("bp2" + P.navy2, [[0, "#173a86"], [0.45, P.navy], [1, "#02050f"]], true);
+/** placa de marca en el frente del pedestal */
+const Placa: React.FC<{ r: number; y: number }> = ({ r, y }) => (
+  <group position={[0, y - 0.25, r * 1.012]}>
+    <mesh><boxGeometry args={[r * 0.95, 0.2, 0.02]} /><meshStandardMaterial color={P.gold} metalness={1} roughness={0.22} /></mesh>
+    <mesh position={[0, 0, 0.012]}><planeGeometry args={[r * 0.9, 0.17]} /><meshBasicMaterial map={textTex(MARCA.nombre, P.ink, 96)} transparent toneMapped={false} /></mesh>
+  </group>
+);
 /** pedestal de mármol negro con aro dorado */
-const Pedestal: React.FC<{ r?: number; y?: number }> = ({ r = 1.6, y = -0.9 }) => (
+const Pedestal: React.FC<{ r?: number; y?: number }> = ({ r = 1.6, y = -0.9 }) => (<>
+
   <group position={[0, y, 0]}>
     <mesh position={[0, -0.25, 0]} receiveShadow castShadow><cylinderGeometry args={[r, r * 1.02, 0.5, 96]} /><meshPhysicalMaterial map={TX.marbleTex("#17161b", "rgba(225,205,175,A)", "marbleK")} roughness={0.2} clearcoat={0.8} /></mesh>
     <mesh position={[0, 0.005, 0]} rotation={[-Math.PI / 2, 0, 0]}><ringGeometry args={[r * 0.97, r, 128]} /><meshStandardMaterial color={P.gold} metalness={1} roughness={0.25} /></mesh>
   </group>
-);
+</>);
 const Studio: React.FC<{ t: number; children: React.ReactNode; blueprint?: boolean }> = ({ t, children, blueprint }) => (
   <>
     <Env bg={blueprint ? BLUEPRINT() : STUDIO()} />
     <Key />
-    <directionalLight position={[3, 2.5, -4]} intensity={2.4} color="#6f9bff" />
-    <directionalLight position={[-4, 1.5, -3]} intensity={1.2} color="#ffb070" />
-    <ambientLight intensity={0.15} />
+    <directionalLight position={[3, 2.5, -4]} intensity={3.2} color={P.cyan} />
+    <directionalLight position={[-4, 1.5, -3]} intensity={2.2} color={P.caramel} />
+    <pointLight position={[0, 3.5, 1.5]} intensity={6} distance={9} color="#fff1d6" />
+    <ambientLight intensity={0.12} />
+    <mesh position={[0, -0.6, -6]}><planeGeometry args={[30, 6]} /><meshBasicMaterial map={TX.glowTex()} color={P.caramel} transparent opacity={0.1} depthWrite={false} blending={THREE.AdditiveBlending} toneMapped={false} /></mesh>
     {blueprint ? <gridHelper args={[16, 64, "#2f7fd6", "#1b4f99"]} position={[0, -0.9, 0]} /> : <Bokeh t={t} />}
     {children}
   </>

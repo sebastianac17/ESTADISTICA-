@@ -3,9 +3,11 @@ import * as THREE from "three";
 import { RoundedBoxGeometry } from "three/examples/jsm/geometries/RoundedBoxGeometry.js";
 import { tex, glowTex } from "../lib/textures";
 import { FONT, SERIF } from "../lib/fonts";
+import TEMARIO from "../../temario.json";
+export const MARCA: any = (TEMARIO as any).marca ?? { nombre: "TU MARCA", handle: "", colores: {} };
 
 // Paleta de marca (misma línea gráfica: azul noche + oro + caramelo + crema)
-export const P = { navy: "#16224a", navy2: "#22336b", gold: "#f3c766", caramel: "#e39a3b", cream: "#fff4dc", blue: "#3d7bff", cyan: "#58d0ff", white: "#f7f5f0", ink: "#0b0f1f", red: "#ff4d5e", green: "#3ddc97" };
+export const P = { navy: "#16224a", navy2: "#22336b", gold: "#f3c766", caramel: "#e39a3b", cream: "#fff4dc", blue: "#3d7bff", cyan: "#58d0ff", white: "#f7f5f0", ink: "#0b0f1f", red: "#ff4d5e", green: "#3ddc97", ...(MARCA.colores ?? {}) };
 
 const rb = (w: number, h: number, d: number, r = 0.06) => new RoundedBoxGeometry(w, h, d, 4, r);
 const gloss = (c: string, o: Partial<THREE.MeshPhysicalMaterialParameters> = {}) => new THREE.MeshPhysicalMaterial({ color: c, roughness: 0.32, clearcoat: 0.8, clearcoatRoughness: 0.15, ...o });

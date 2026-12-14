@@ -67,3 +67,9 @@ Iconos 3D disponibles: `telefono`, `robot`, `navegador`, `codigo`, `chip`, `mega
 ## Comprobación de calidad
 1. `out/tira.jpg`: textos legibles, nada cortado, objetos dentro del cuadro.
 2. `ffprobe`: 1080x1920, 30 fps, yuv420p, AAC. La mezcla sale a −14 LUFS.
+
+## Marca (branding)
+- `temario.json` → `marca` define `nombre`, `handle`, `slogan` y `colores`. Los colores sustituyen la paleta de todo el 3D y de los rótulos.
+- Si existe `public/marca/logo.png` (cuadrado), se usa como sello en lugar del monograma.
+- Cada video muestra un sello de marca fijo arriba a la izquierda y la firma "POR <MARCA> · <SLOGAN>" en el CTA.
+- La imagen lleva bloom, viñeta, gradación de color y fugas de luz con los colores de la marca.
