@@ -1,1 +1,12 @@
-{ "siguiente": 0, "historial": [] }
+{
+ "siguiente": 1,
+ "historial": [
+  {
+   "id": "0000",
+   "modulo": "Anuncios",
+   "tema": "Qué son las campañas CBO (presupuesto Advantage+ de campaña)",
+   "angulo": "dolor",
+   "fecha": "2026-12-14 23:35 UTC"
+  }
+ ]
+}
