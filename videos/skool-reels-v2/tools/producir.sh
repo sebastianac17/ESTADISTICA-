@@ -19,7 +19,7 @@ video)
   for i in 1 2 3 4 5; do node render.mjs video 2>&1 | tail -3 | tee salida/v.log; grep -q PARCIAL salida/v.log || break; done
   python3 tools/ritmo.py salida/reel.mp4 --tiempos src/datos/tiempos.json || true
   node render.mjs portada
-  cp salida/reel.mp4 salida/reel_$ID.mp4; cp salida/portada.png salida/portada_$ID.png; cp src/datos/plan.json planes/$ID.json
+  ffmpeg -y -loglevel error -i salida/reel.mp4 -c:v libx264 -crf 17 -preset slow -pix_fmt yuv420p -color_range tv -movflags +faststart -c:a copy salida/reel_$ID.mp4; cp salida/portada.png salida/portada_$ID.png; cp src/datos/plan.json planes/$ID.json
   ffprobe -v error -show_entries stream=codec_name,width,height,pix_fmt -show_entries format=duration -of compact salida/reel_$ID.mp4
   echo "LISTO salida/reel_$ID.mp4" ;;
 *) echo "uso: preparar | revisar | video"; exit 1 ;;
