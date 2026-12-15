@@ -1,6 +1,7 @@
 import React, { useLayoutEffect, useMemo } from "react";
 import * as THREE from "three";
 import { useThree } from "@react-three/fiber";
+import { useCurrentFrame } from "remotion";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
 import { RoundedBoxGeometry } from "three/examples/jsm/geometries/RoundedBoxGeometry.js";
 import { tex, glowTex } from "../lib/textures";
@@ -25,10 +26,12 @@ export const Env: React.FC<{ exposure?: number }> = ({ exposure = 1.05 }) => {
 };
 export const Lights: React.FC = () => (
   <>
-    <directionalLight position={[-3, 5, 5]} intensity={2.2} color="#ffffff" castShadow shadow-mapSize={[1024, 1024]} shadow-bias={-0.0005} />
-    <directionalLight position={[4, 1, -3]} intensity={3} color={K.blue} />
-    <directionalLight position={[-4, -1, -2]} intensity={2} color="#a05cff" />
-    <ambientLight intensity={0.18} />
+    <spotLight position={[-3.5, 6, 6]} angle={0.5} penumbra={0.9} decay={0} intensity={2.6} color="#fff4ea" castShadow shadow-mapSize={[2048, 2048]} shadow-bias={-0.0004} shadow-radius={6} />
+    <directionalLight position={[2.5, 3, 4]} intensity={0.45} color="#cfdcff" />
+    <directionalLight position={[4.5, 1.5, -3]} intensity={4.2} color={K.blue} />
+    <directionalLight position={[-4.5, 0.5, -2.5]} intensity={3.2} color="#a05cff" />
+    <pointLight position={[0, -1.2, 2]} intensity={0.6} decay={0} color="#5d7bff" />
+    <hemisphereLight args={["#3a3f8a", "#0a0a18", 0.35]} />
   </>
 );
 export const Glow: React.FC<{ pos?: V3; s?: number; col?: string; o?: number }> = ({ pos = [0, 0, 0], s = 2, col = K.blue, o = 0.5 }) => (
@@ -83,16 +86,35 @@ export const roundedPlane = (w: number, h: number, r: number) => {
   return g;
 };
 const PW = 0.95, PH = 1.95, PD = 0.1;
-const phoneGeo = new RoundedBoxGeometry(PW, PH, PD, 6, 0.14);
+const phoneGeo = (() => { const b = 0.025, w = PW - 2 * b, h = PH - 2 * b, r = 0.13, x = -w / 2, y = -h / 2; const sh = new THREE.Shape();
+  sh.moveTo(x + r, y); sh.lineTo(x + w - r, y); sh.absarc(x + w - r, y + r, r, -Math.PI / 2, 0, false); sh.lineTo(x + w, y + h - r); sh.absarc(x + w - r, y + h - r, r, 0, Math.PI / 2, false);
+  sh.lineTo(x + r, y + h); sh.absarc(x + r, y + h - r, r, Math.PI / 2, Math.PI, false); sh.lineTo(x, y + r); sh.absarc(x + r, y + r, r, Math.PI, Math.PI * 1.5, false);
+  const g = new THREE.ExtrudeGeometry(sh, { depth: PD - 2 * b, bevelEnabled: true, bevelThickness: b, bevelSize: b, bevelSegments: 6, curveSegments: 24 }); g.center(); g.computeVertexNormals(); return g; })();
 const screenGeo = roundedPlane(PW - 0.07, PH - 0.07, 0.11);
-const frameMat = new THREE.MeshPhysicalMaterial({ color: "#20232c", metalness: 0.9, roughness: 0.22, clearcoat: 1, clearcoatRoughness: 0.1 });
+const frameMat = new THREE.MeshPhysicalMaterial({ color: "#3a3e4c", metalness: 1, roughness: 0.18, clearcoat: 1, clearcoatRoughness: 0.06, envMapIntensity: 1.3 });
+const bezelMat = new THREE.MeshPhysicalMaterial({ color: "#050608", metalness: 0.2, roughness: 0.1, clearcoat: 1 });
+const bezelGeo = roundedPlane(PW - 0.035, PH - 0.035, 0.125);
+/** reflejo diagonal que barre el cristal (como en los renders de producto) */
+const glareTex = () => tex("glare3", 256, 256, (g, w, h) => {
+  const l = g.createLinearGradient(0, h, w, 0); l.addColorStop(0, "rgba(255,255,255,0)"); l.addColorStop(0.46, "rgba(255,255,255,0)"); l.addColorStop(0.5, "rgba(255,255,255,0.5)"); l.addColorStop(0.53, "rgba(255,255,255,0.04)"); l.addColorStop(0.58, "rgba(255,255,255,0.18)"); l.addColorStop(0.61, "rgba(255,255,255,0)"); l.addColorStop(1, "rgba(255,255,255,0)");
+  g.fillStyle = l; g.fillRect(0, 0, w, h);
+});
+const GL = new Map<number, THREE.Texture>();
+const Glare: React.FC<{ seed: number }> = ({ seed }) => {
+  const f = useCurrentFrame(); const k = ((f / 30) * 0.42 + seed) % 2.2 - 0.6; // -0.6..1.6, visible 0..1
+  if (k < -0.3 || k > 1.3) return null; const q = Math.round(k * 50);
+  let tx = GL.get(q); if (!tx) { tx = glareTex().clone(); tx.needsUpdate = true; tx.offset.set(-(q / 50 - 0.5) * 1.4, (q / 50 - 0.5) * 1.4); GL.set(q, tx); }
+  return <mesh geometry={screenGeo} position={[0, 0, PD / 2 + 0.008]}><meshBasicMaterial map={tx} transparent opacity={0.35} depthWrite={false} blending={THREE.AdditiveBlending} toneMapped={false} /></mesh>;
+};
 /** Celular 3D realista con pantalla (textura) y dynamic island */
-export const Phone: React.FC<{ map: THREE.Texture; children?: React.ReactNode; dim?: number }> = ({ map, children, dim = 0 }) => (
+export const Phone: React.FC<{ map: THREE.Texture; children?: React.ReactNode; dim?: number; seed?: number }> = ({ map, children, dim = 0, seed = 0 }) => (
   <group>
     <mesh geometry={phoneGeo} material={frameMat} castShadow />
-    <mesh geometry={screenGeo} position={[0, 0, PD / 2 + 0.002]}><meshBasicMaterial map={map} toneMapped={false} color={new THREE.Color(1, 1, 1).multiplyScalar(1 - dim * 0.7)} /></mesh>
-    <mesh geometry={screenGeo} position={[0, 0, PD / 2 + 0.004]}><meshPhysicalMaterial transparent opacity={0.08} roughness={0.05} clearcoat={1} color="#ffffff" /></mesh>
-    <mesh position={[0, PH / 2 - 0.1, PD / 2 + 0.006]} rotation={[0, 0, Math.PI / 2]}><capsuleGeometry args={[0.03, 0.16, 4, 12]} /><meshBasicMaterial color="#000" /></mesh>
+    <mesh geometry={bezelGeo} material={bezelMat} position={[0, 0, PD / 2 + 0.001]} />
+    <mesh geometry={screenGeo} position={[0, 0, PD / 2 + 0.004]}><meshBasicMaterial map={map} toneMapped={false} color={new THREE.Color(1, 1, 1).multiplyScalar(1 - dim * 0.7)} /></mesh>
+    <mesh geometry={screenGeo} position={[0, 0, PD / 2 + 0.006]}><meshPhysicalMaterial transparent opacity={0.025} roughness={0.03} clearcoat={1} color="#ffffff" /></mesh>
+    <Glare seed={seed} />
+    <mesh position={[0, PH / 2 - 0.1, PD / 2 + 0.01]} rotation={[0, 0, Math.PI / 2]}><capsuleGeometry args={[0.03, 0.16, 4, 12]} /><meshBasicMaterial color="#000" /></mesh>
     {[0.35, 0.15].map((y) => <mesh key={y} position={[-PW / 2 - 0.005, y + 0.3, 0]}><boxGeometry args={[0.02, 0.14, 0.04]} /><primitive object={frameMat} attach="material" /></mesh>)}
     <group position={[0, 0, PD / 2 + 0.01]}>{children}</group>
   </group>
@@ -106,10 +128,10 @@ export const Finger: React.FC<{ u: number; t0: number; target: V3 }> = ({ u, t0,
   const k = u - t0; if (k < -0.6 || k > 1.6) return null;
   const inA = clamp((k + 0.6) / 0.6); const press = k > 0 && k < 0.25 ? Math.sin((k / 0.25) * Math.PI) : 0; const out = clamp((k - 0.9) / 0.6);
   const e = 1 - Math.pow(1 - inA, 3);
-  const from: V3 = [target[0] + 1.6, target[1] - 2.4, target[2] + 1.2];
-  const p: V3 = [from[0] + (target[0] - from[0]) * e + out * 1.6, from[1] + (target[1] - from[1]) * e - out * 2.4, from[2] + (target[2] + 0.18 - from[2]) * e - press * 0.08 + out * 1.0];
+  const from: V3 = [target[0] + 2.4, target[1] - 0.9, target[2] + 1.4];
+  const p: V3 = [from[0] + (target[0] - from[0]) * e + out * 2.2, from[1] + (target[1] - from[1]) * e - out * 0.8, from[2] + (target[2] + 0.18 - from[2]) * e - press * 0.08 + out * 1.0];
   return <group position={p} rotation={[0.5, 0, 0.55]}>
-    <mesh position={[0, -0.75, 0]} material={skin} castShadow><capsuleGeometry args={[0.13, 1.4, 8, 24]} /></mesh>
+    <mesh position={[0, -0.6, 0]} material={skin} castShadow><capsuleGeometry args={[0.13, 1.1, 8, 24]} /></mesh>
     <mesh position={[0, -0.02, 0.07]} scale={[0.85, 1.2, 0.35]} material={nail}><sphereGeometry args={[0.1, 20, 16]} /></mesh>
   </group>;
 };

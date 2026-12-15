@@ -3,7 +3,7 @@ import * as THREE from "three";
 import { AbsoluteFill, Audio, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig, getStaticFiles } from "remotion";
 import { ThreeCanvas } from "@remotion/three";
 import { useThree } from "@react-three/fiber";
-import { EffectComposer, Bloom, Vignette } from "@react-three/postprocessing";
+import { EffectComposer, Bloom, Vignette, N8AO, ChromaticAberration } from "@react-three/postprocessing";
 import { SceneView, camFor } from "./scenes/Scenes";
 import { K } from "./scenes/Kit";
 import { FONT, fontsReady } from "./lib/fonts";
@@ -105,13 +105,16 @@ export const Video: React.FC = () => {
           <ThreeCanvas width={width} height={height} shadows dpr={1} gl={{ antialias: true }} camera={{ fov: 34, position: [0, 0.6, 6] }}>
             <Rig t={t} />
             <SceneView key={i} e={s.e} u={t - s.t0} d={s.t1 - s.t0} t={t} hook={i === 0} com={COM} />
-            <EffectComposer multisampling={4}>
-              <Bloom mipmapBlur luminanceThreshold={0.82} luminanceSmoothing={0.2} intensity={0.6} radius={0.65} />
+            <EffectComposer multisampling={4} enableNormalPass={false}>
+              <N8AO aoRadius={0.6} distanceFalloff={0.6} intensity={2.2} quality="medium" halfRes />
+              <Bloom mipmapBlur luminanceThreshold={0.78} luminanceSmoothing={0.25} intensity={0.75} radius={0.7} />
+              <ChromaticAberration offset={new THREE.Vector2(0.0006 + g * 0.006, 0.0004)} radialModulation modulationOffset={0.35} />
               <Vignette offset={0.3} darkness={0.5} />
             </EffectComposer>
           </ThreeCanvas>
         )}
       </AbsoluteFill>
+      {g > 0 && <AbsoluteFill style={{ mixBlendMode: "screen", opacity: g * 0.55, background: "radial-gradient(ellipse at 85% 30%, rgba(120,90,255,0.9), rgba(47,107,255,0.35) 35%, transparent 65%)" }} />}
       {g > 0.3 && <AbsoluteFill style={{ background: `repeating-linear-gradient(0deg, rgba(255,255,255,0.06) 0 2px, transparent 2px 6px)` }} />}
       {ready && <><Brand t={t} /><Captions t={t} /><CtaCard t={t} /></>}
       <Grain frame={frame} />

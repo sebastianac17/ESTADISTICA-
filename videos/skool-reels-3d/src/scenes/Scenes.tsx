@@ -4,6 +4,7 @@ import { RoundedBoxGeometry } from "three/examples/jsm/geometries/RoundedBoxGeom
 import { clamp, prog, easeOut, easeInOut, lerp, springA, noise1 } from "../lib/core";
 import { tex } from "../lib/textures";
 import { FONT } from "../lib/fonts";
+import { Stage } from "./Stage";
 import { K, V3, Env, Lights, Glow, Label, Phone, PHONE, Finger, Ripple, Hearts, reelTex, viewsTex, fmtViews, emojiTex, badgeTex, EMOJI } from "./Kit";
 
 export type Escena = { tipo: string; [k: string]: any };
@@ -46,7 +47,7 @@ const MovilesScene: React.FC<{ e: Escena; u: number; t: number }> = ({ e, u, t }
     <Glow pos={[0, 0, -1.5]} s={5} col="#6b3dff" o={0.3} />
     {P.slice(0, 3).map((s, i) => { const k = pop(u, 0.1 + i * 0.3); const [p, r] = lay[P.length === 2 ? i : i];
       return <group key={i} position={[p[0], p[1] + (1 - k) * -2 + Math.sin(u * 1.2 + i) * 0.03, p[2]]} rotation={r as any} scale={0.9 * k}>
-        <Phone map={reelTex(s.titulo ?? "", s.color ?? ["#5a1d6b", "#1d3a6b", "#6b3a1d"][i])}><ReelScreen s={s} u={u} t0={0.3 + i * 0.3} /></Phone>
+        <Phone seed={i * 0.7} map={reelTex(s.titulo ?? "", s.color ?? ["#5a1d6b", "#1d3a6b", "#6b3a1d"][i])}><ReelScreen s={s} u={u} t0={0.3 + i * 0.3} /></Phone>
         {s.etiqueta && <Label txt={s.etiqueta} pos={[0, 1.12, 0.2]} w={1.0} />}
       </group>; })}
   </>;
@@ -99,9 +100,9 @@ const TiendasScene: React.FC<{ e: Escena; u: number; d: number; t: number }> = (
 const ComparaScene: React.FC<{ e: Escena; u: number; d: number; t: number }> = ({ e, u, d }) => {
   const S = [e.izq ?? {}, e.der ?? {}]; const win = e.ganador === "izq" ? 0 : 1; const wk = prog(u, d * 0.55, d * 0.55 + 0.4, easeOut);
   return <>
-    {S.map((s, i) => { const k = pop(u, 0.05 + i * 0.35); const x = i ? 1.0 : -1.0; const isW = i === win;
+    {S.map((s, i) => { const k = pop(u, 0.05 + i * 0.35); const x = i ? 0.9 : -0.9; const isW = i === win;
       return <group key={i} position={[x, (1 - k) * -2, isW ? wk * 0.4 : -wk * 0.3]} rotation={[0.05, i ? -0.25 : 0.25, 0]} scale={1.0 * (isW ? 1 + wk * 0.08 : 1 - wk * 0.08)}>
-        <Phone map={reelTex(s.titulo ?? "", s.color ?? (i ? "#1d4a6b" : "#4a1d2b"), "plano")} dim={!isW ? wk : 0}><ReelScreen s={{ ...s, vistas: s.vistas ?? 0 }} u={u} t0={0.2 + i * 0.3} /></Phone>
+        <Phone seed={i * 0.9} map={reelTex(s.titulo ?? "", s.color ?? (i ? "#1d4a6b" : "#4a1d2b"), "plano")} dim={!isW ? wk : 0}><ReelScreen s={{ ...s, vistas: s.vistas ?? 0 }} u={u} t0={0.2 + i * 0.3} /></Phone>
         <Label txt={s.t ?? ""} pos={[0, 1.2, 0.2]} w={1.3} border={isW && wk > 0.5 ? K.green : K.blue} />
         {wk > 0 && <sprite position={[0.42, 0.85, 0.3]} scale={[0.45 * wk, 0.45 * wk, 1]}><spriteMaterial map={badgeTex(isW)} transparent depthTest={false} toneMapped={false} /></sprite>}
         {isW && wk > 0 && <Glow pos={[0, 0, -0.5]} s={3 * wk} col={K.green} o={0.3} />}
@@ -116,8 +117,8 @@ const cardTex = (emoji: string, txt: string, hi: boolean) => tex(`card${emoji}${
   let s = 62; g.font = `800 ${s}px ${FONT}`; while (g.measureText(txt).width > w - 230 && s > 24) { s -= 2; g.font = `800 ${s}px ${FONT}`; } g.fillStyle = "#fff"; g.fillText(txt, 190, h / 2 + 4);
 });
 const FlujoScene: React.FC<{ e: Escena; u: number; d: number; t: number }> = ({ e, u, d }) => {
-  const nodos: { emoji: string; t: string }[] = e.nodos ?? []; const n = nodos.length; const step = 2.9 / Math.max(1, n - 1);
-  const pos: V3[] = nodos.map((_, i) => [Math.sin(i * 1.7) * 0.35, 1.35 - i * step, 0]);
+  const nodos: { emoji: string; t: string }[] = e.nodos ?? []; const n = nodos.length; const step = 2.65 / Math.max(1, n - 1);
+  const pos: V3[] = nodos.map((_, i) => [Math.sin(i * 1.7) * 0.35, 1.6 - i * step, 0]);
   const curves = useMemo(() => pos.slice(1).map((p, i) => new THREE.CatmullRomCurve3([new THREE.Vector3(pos[i][0], pos[i][1] - 0.2, 0), new THREE.Vector3((pos[i][0] + p[0]) / 2 + 0.3, (pos[i][1] + p[1]) / 2, 0.15), new THREE.Vector3(p[0], p[1] + 0.2, 0)])), [n]);
   const per = (d * 0.8) / Math.max(1, n);
   return <group position={[0, -0.15, 0]} rotation={[0, Math.sin(u * 0.4) * 0.12, 0]}>
@@ -128,6 +129,55 @@ const FlujoScene: React.FC<{ e: Escena; u: number; d: number; t: number }> = ({ 
       <mesh><tubeGeometry args={[c, 32, 0.018, 8, false]} /><meshBasicMaterial color={K.cyan} transparent opacity={0.7 * k} toneMapped={false} /></mesh>
       {[0, 0.5].map((o) => <mesh key={o} position={c.getPoint((u * 0.8 + o) % 1)}><sphereGeometry args={[0.045, 12, 10]} /><meshBasicMaterial color="#ffffff" toneMapped={false} /></mesh>)}
     </group>; })}
+  </group>;
+};
+
+
+// ============ TOKENS: la frase en fichas 3D y el modelo elige la palabra siguiente ============
+const tokTex = (txt: string, mode: number, pw: number) => tex(`tok${txt}${mode}${pw}`, pw, 150, (g, w, h) => {
+  g.textAlign = "center"; g.textBaseline = "middle"; let s = 92; g.font = `900 ${s}px ${FONT}`; while (g.measureText(txt).width > w - 40 && s > 30) { s -= 4; g.font = `900 ${s}px ${FONT}`; }
+  g.fillStyle = mode === 2 ? "#06140e" : "#ffffff"; g.fillText(txt, w / 2, h / 2 + 6);
+});
+const pctTex = (txt: string, col: string) => tex(`pct${txt}${col}`, 256, 110, (g, w, h) => { g.textAlign = "left"; g.textBaseline = "middle"; g.font = `900 78px ${FONT}`; g.fillStyle = col; g.fillText(txt, 6, h / 2 + 4); });
+const tileMats = [
+  new THREE.MeshPhysicalMaterial({ color: "#151a3a", roughness: 0.18, metalness: 0.3, clearcoat: 1, clearcoatRoughness: 0.05 }),
+  new THREE.MeshPhysicalMaterial({ color: "#2f6bff", roughness: 0.15, metalness: 0.2, clearcoat: 1, emissive: "#1d3fb0", emissiveIntensity: 0.5 }),
+  new THREE.MeshPhysicalMaterial({ color: "#2ee59d", roughness: 0.15, metalness: 0.1, clearcoat: 1, emissive: "#18a86e", emissiveIntensity: 0.6 }),
+];
+const tileGeo = new Map<number, THREE.BufferGeometry>();
+const TW = (txt: string) => 0.32 + txt.length * 0.1;
+const Tile: React.FC<{ txt: string; mode: number; pos: V3; k: number; rot?: number }> = ({ txt, mode, pos, k, rot = 0 }) => {
+  const w = Math.round(TW(txt) * 20) / 20; let g = tileGeo.get(w); if (!g) { g = new RoundedBoxGeometry(w, 0.42, 0.16, 4, 0.07); tileGeo.set(w, g); }
+  return <group position={pos} scale={Math.max(0.001, k)} rotation={[0, rot, 0]}>
+    <mesh geometry={g} material={tileMats[mode]} castShadow />
+    <mesh position={[0, 0, 0.082]}><planeGeometry args={[w - 0.06, 0.3]} /><meshBasicMaterial map={tokTex(txt, mode, Math.round((w - 0.06) * 500))} transparent toneMapped={false} depthWrite={false} /></mesh>
+  </group>;
+};
+const TokensScene: React.FC<{ e: Escena; u: number; d: number; t: number }> = ({ e, u, d }) => {
+  const fr: string[] = e.frase ?? []; const ops: { t: string; p: number }[] = e.opciones ?? [];
+  // frase en 2 filas centradas + hueco al final
+  const rows: string[][] = [fr.slice(0, Math.ceil(fr.length / 2)), [...fr.slice(Math.ceil(fr.length / 2)), "___"]];
+  const tiles: { txt: string; x: number; y: number; i: number }[] = []; let idx = 0;
+  rows.forEach((r, ri) => { const tot = r.reduce((a, s) => a + TW(s), 0) + (r.length - 1) * 0.1; let x = -tot / 2; r.forEach((s) => { tiles.push({ txt: s, x: x + TW(s) / 2, y: 1.45 - ri * 0.55, i: idx++ }); x += TW(s) + 0.1; }); });
+  const blank = tiles[tiles.length - 1]; const tOps = Math.min(d * 0.3, 1.6); const tWin = Math.min(d * 0.68, tOps + 2.2);
+  const fly = prog(u, tWin, tWin + 0.55, easeInOut); const win = ops.reduce((b, o, i) => (o.p > ops[b].p ? i : b), 0);
+  return <group position={[0, -0.2, 0]} rotation={[0.05, Math.sin(u * 0.45) * 0.1, 0]}>
+    <Glow pos={[0, 0.6, -1.2]} s={5} col="#3d5bff" o={0.28} />
+    {tiles.map((tl) => { const isB = tl === blank; const k = pop(u, 0.05 + tl.i * 0.12);
+      if (isB && fly > 0.98) return null;
+      return <Tile key={tl.i} txt={tl.txt} mode={0} pos={[tl.x, tl.y + Math.sin(u * 2 + tl.i) * 0.02, isB ? Math.sin(u * 6) * 0.04 : 0]} k={k} />; })}
+    {ops.map((o, i) => { const k = pop(u, tOps + i * 0.18); const y = 0.2 - i * 0.55; const isW = i === win; const bar = prog(u, tOps + 0.3 + i * 0.18, tOps + 1.3 + i * 0.18, easeOut) * o.p;
+      const w0 = TW(o.t); const x0 = -1.3 + w0 / 2; const bx = -1.3 + Math.max(...ops.map((q) => TW(q.t))) + 0.12;
+      const p: V3 = isW && fly > 0 ? [lerp(x0, blank.x, fly), lerp(y, blank.y, fly) + Math.sin(fly * Math.PI) * 0.5, Math.sin(fly * Math.PI) * 0.9] : [x0, y, 0];
+      const on = isW && u > tWin - 0.4;
+      return <group key={i}>
+        <Tile txt={o.t} mode={isW && fly > 0.98 ? 2 : on ? 1 : 0} pos={p} k={k} rot={isW ? fly * Math.PI * 2 : 0} />
+        {k > 0.05 && <>
+          <mesh position={[bx + 0.55 * bar, y, -0.02]} scale={[Math.max(0.001, 1.1 * bar), 1, 1]}><boxGeometry args={[1, 0.2, 0.08]} /><meshPhysicalMaterial color={isW ? K.green : "#5a6aa8"} emissive={isW ? "#14a86a" : "#1a2250"} emissiveIntensity={isW ? 0.9 : 0.4} roughness={0.2} clearcoat={1} /></mesh>
+          <mesh position={[bx + 1.1 * bar + 0.3, y, 0.05]}><planeGeometry args={[0.46, 0.2]} /><meshBasicMaterial map={pctTex(`${Math.round(o.p * 100 * prog(u, tOps + 0.3 + i * 0.18, tOps + 1.3 + i * 0.18, easeOut))}%`, isW ? K.green : "#b8c2ff")} transparent toneMapped={false} depthWrite={false} /></mesh>
+        </>}
+      </group>; })}
+    {fly > 0.98 && <Glow pos={[blank.x, blank.y, 0.2]} s={1.6 * (1 - prog(u, tWin + 0.55, tWin + 1.4))} col={K.green} o={0.8} />}
   </group>;
 };
 
@@ -160,16 +210,17 @@ export const SceneView: React.FC<{ e: Escena; u: number; d: number; t: number; h
     case "comparacion": return <ComparaScene {...p} />;
     case "flujo": return <FlujoScene {...p} />;
     case "cta": return <CtaScene {...p} />;
+    case "tokens": return <TokensScene {...p} />;
     default: return <MovilScene {...p} />;
   } })();
-  return <><Env /><Lights />{body}</>;
+  return <><Env /><Lights /><Stage t={p.t} accent={p.e.tipo === "cta" ? K.green : K.blue} />{body}</>;
 };
 
 /** cámara: empuje lento + leve órbita; el objeto queda centrado algo por debajo de los subtítulos */
 export const camFor = (e: Escena, u: number, d: number, hook: boolean) => {
   const k = clamp(u / Math.max(0.1, d)); const sm = k * k * (3 - 2 * k);
-  const dist: Record<string, [number, number]> = { movil: [7.4, 6.5], moviles: [9.6, 8.8], ventana: [9.4, 8.6], tiendas: [8.6, 7.8], comparacion: [9.2, 8.5], flujo: [9.6, 8.9], cta: [6.4, 6.0] };
-  const [r0, r1] = dist[e.tipo] ?? dist.movil; const r = lerp(hook ? 9.5 : r0, r1, hook ? easeOut(clamp(u / 1.4)) : sm);
+  const dist: Record<string, [number, number]> = { movil: [7.0, 6.1], moviles: [9.1, 8.3], ventana: [8.9, 8.1], tiendas: [8.2, 7.4], comparacion: [9.4, 8.8], flujo: [9.7, 9.0], cta: [6.4, 6.0], tokens: [8.6, 7.9] };
+  const [r0, r1] = dist[e.tipo] ?? dist.movil; const r = lerp(hook ? 8.6 : r0, r1, hook ? easeOut(clamp(u / 1.4)) : sm);
   const a = lerp(-0.08, 0.08, sm); const ly = 0.42;
-  return { p: new THREE.Vector3(Math.sin(a) * r, ly + 0.25, Math.cos(a) * r), l: new THREE.Vector3(0, ly, 0), fov: 34 };
+  return { p: new THREE.Vector3(Math.sin(a) * r, ly + 0.6, Math.cos(a) * r), l: new THREE.Vector3(0, ly, 0), fov: 34 };
 };

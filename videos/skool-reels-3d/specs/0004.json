@@ -1,0 +1,25 @@
+{
+ "id": "0004",
+ "modulo": "Inteligencia Artificial",
+ "tema": "Qué es un LLM",
+ "angulo": "resultado",
+ "voz": "ef_dora",
+ "destacar": ["anuncios", "segundos", "LLM", "ChatGPT", "Claude", "predecir", "siguiente", "instrucción", "borrador", "prompt", "venden", "rápido"],
+ "pronunciacion": { "LLM": "ele ele eme", "LLMs": "ele ele emes", "ChatGPT": "chat yi pi ti", "Claude": "clod", "Skool": "skul", "IA": "i a", "prompt": "promt", "prompts": "promts" },
+ "lineas": [
+  { "texto": "¿Y si tus anuncios, correos y respuestas a clientes se escribieran en segundos?",
+    "escena": { "tipo": "movil", "pantalla": { "titulo": "Tu anuncio / YA ESTÁ LISTO", "emoji": "✍️", "color": "#2b1d6b", "vistas": 52000, "brillo": "#9f7bff" }, "toque": 1.7, "corazones": true } },
+  { "texto": "Eso lo hace un LLM: el cerebro que hay detrás de ChatGPT y de Claude.",
+    "escena": { "tipo": "ventana", "pestanas": ["Claude", "ChatGPT"], "mensaje": "Escribe un anuncio corto para mi tienda de café", "respuesta": ["Pensando…", "¿Tu mañana sin buen café?", "Pide hoy y te llega a casa."] } },
+  { "texto": "Leyó enormes cantidades de texto y aprendió a predecir la palabra que sigue.",
+    "escena": { "tipo": "tokens", "frase": ["La", "capital", "de", "Colombia", "es"], "opciones": [ { "t": "Bogotá", "p": 0.92 }, { "t": "Medellín", "p": 0.05 }, { "t": "Cali", "p": 0.03 } ] } },
+  { "texto": "Tú le das una instrucción clara, él entiende el contexto y te entrega un borrador listo.",
+    "escena": { "tipo": "flujo", "nodos": [ { "emoji": "📝", "t": "Tu instrucción" }, { "emoji": "🧠", "t": "El LLM" }, { "emoji": "🔮", "t": "Palabra a palabra" }, { "emoji": "✅", "t": "Tu borrador" } ] } },
+  { "texto": "Con un prompt vago, respuestas genéricas. Con un buen prompt, textos que venden.",
+    "escena": { "tipo": "comparacion", "izq": { "t": "PROMPT VAGO", "titulo": "Respuesta / GENÉRICA", "emoji": "😐", "color": "#4a1d2b" }, "der": { "t": "BUEN PROMPT", "titulo": "Texto que / VENDE", "emoji": "🚀", "color": "#1d3a7a" }, "ganador": "der" } },
+  { "texto": "Así creas anuncios, guiones y respuestas para tu negocio mucho más rápido.",
+    "escena": { "tipo": "moviles", "pantallas": [ { "titulo": "Anuncio / LISTO", "emoji": "📣", "vistas": 0, "color": "#5a1d6b" }, { "titulo": "Respuesta / A CLIENTES", "emoji": "💬", "vistas": 0, "color": "#123d5a" }, { "titulo": "Guion de reel / LISTO", "emoji": "🎬", "vistas": 0, "color": "#2b1d6b" } ] } },
+  { "texto": "En la comunidad Imperio IA, en Skool, aprendes a usar LLMs y prompts en tu negocio, paso a paso. Únete hoy: toca el botón de abajo.",
+    "escena": { "tipo": "cta" } }
+ ]
+}

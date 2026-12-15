@@ -30,6 +30,7 @@ La voz es latina: Kokoro `ef_dora`, `lang es-419`, velocidad 1.05.
      - `tiendas`: `negocios` [3–5], `destacar` (índice).
      - `comparacion`: `izq`/`der` {t, titulo, emoji, color}, `ganador`.
      - `flujo`: `nodos` [{emoji, t} × 3–4].
+     - `tokens`: `frase` [4–6 palabras cortas] y `opciones` [{t, p} × 3]; la opción de mayor `p` vuela al hueco. Úsala para explicar cómo "piensa" o decide algo (IA, prompts, pujas, algoritmos).
      - `cta`.
    - No repitas el mismo tipo dos veces seguidas.
    - **Última línea:** escena `cta`. La voz invita a la comunidad Imperio IA en Skool, dice qué se aprende allí del tema y termina con "Únete hoy: toca el botón de abajo".
@@ -50,3 +51,19 @@ La voz es latina: Kokoro `ef_dora`, `lang es-419`, velocidad 1.05.
 
 Si algo bloquea la producción, no avances `estado.json` y explica el bloqueo.
 Datos de marca y comunidad: `temario.json` → `marca` y `comunidad`.
+
+## Calidad gráfica v3 (no quitar)
+Todas las escenas comparten `src/scenes/Stage.tsx`:
+- piso espejo real (`Reflector`), un velo con rejilla neón y una sombra de contacto;
+- haces de luz volumétricos, bokeh lejano y polvo en suspensión.
+
+En `Kit.tsx`:
+- celular extruido con biselado y esquinas redondeadas reales, y bisel negro;
+- reflejo diagonal que barre el cristal;
+- luz principal spot con sombra suave, y contraluces azul y morado.
+
+En el postproceso de `Video.tsx`: N8AO (oclusión ambiental), Bloom, aberración cromática sutil y destello de luz en cada corte.
+
+Antes de renderizar, revisa con `stills`:
+- que nada quede por debajo del piso (y < −1.55), salvo entradas de menos de 0,3 s;
+- que nada se corte por los lados.
