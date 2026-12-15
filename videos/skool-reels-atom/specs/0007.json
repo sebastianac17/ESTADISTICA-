@@ -1,0 +1,130 @@
+{
+ "id": "0007",
+ "formato": "atom",
+ "modulo": "Anuncios",
+ "tema": "En Meta, tu creativo es tu nueva segmentación",
+ "angulo": "tendencia",
+ "voz": "eleven",
+ "historia": "creativos",
+ "destacar": [
+  "Meta,",
+  "segmentación.",
+  "creativo",
+  "solo",
+  "ganchos",
+  "formatos",
+  "amplio,",
+  "señales,",
+  "cliente.",
+  "creativos"
+ ],
+ "pronunciacion": {
+  "Skool": "skul",
+  "IA": "i a"
+ },
+ "lineas": [
+  {
+   "texto": "En Meta, tu anuncio ya es tu segmentación.",
+   "toma": "gancho"
+  },
+  {
+   "texto": "El sistema lee tu creativo y decide a quién mostrarlo. Por eso, un solo anuncio no alcanza.",
+   "toma": "sistema"
+  },
+  {
+   "texto": "Uno: ganchos distintos para cada tipo de cliente.",
+   "toma": "p1"
+  },
+  {
+   "texto": "Dos: formatos variados. Video, carrusel e imagen.",
+   "toma": "p2"
+  },
+  {
+   "texto": "Tres: público amplio, para que el sistema aprenda.",
+   "toma": "p3"
+  },
+  {
+   "texto": "Más creativos le dan más señales, y tu anuncio encuentra a su cliente.",
+   "toma": "resultado"
+  },
+  {
+   "texto": "En Imperio IA, en Skool, aprendes a crear estos creativos con IA. Únete hoy: toca el botón de abajo.",
+   "toma": "cta"
+  }
+ ],
+ "sellos": [
+  {
+   "txt": "POCAS SEÑALES",
+   "col": "#ff3b4e",
+   "rot": -7,
+   "desde": "solo",
+   "hasta": [
+    2,
+    -0.1
+   ]
+  },
+  {
+   "txt": "ENCONTRÓ CLIENTE ✓",
+   "col": "#2ee59d",
+   "rot": 5,
+   "desde": "encuentra",
+   "hasta": [
+    6,
+    -0.15
+   ]
+  }
+ ],
+ "marcadores": [
+  {
+   "id": "m1",
+   "n": "1",
+   "titulo": "Ganchos distintos",
+   "sub": "“¿Tu café se enfría antes de las 9?”",
+   "col": "#2f6bff",
+   "desde": [
+    2,
+    0.7
+   ],
+   "hasta": [
+    3,
+    -0.1
+   ],
+   "cx": 540,
+   "cy": 1430
+  },
+  {
+   "id": "m2",
+   "n": "2",
+   "titulo": "Formatos variados",
+   "sub": "Video · carrusel · imagen",
+   "col": "#18b26b",
+   "desde": [
+    3,
+    0.7
+   ],
+   "hasta": [
+    4,
+    -0.1
+   ],
+   "cx": 540,
+   "cy": 1430
+  },
+  {
+   "id": "m3",
+   "n": "3",
+   "titulo": "Público amplio",
+   "sub": "Sin cerrar edades ni intereses: el sistema aprende",
+   "col": "#ff8a1f",
+   "desde": [
+    4,
+    0.7
+   ],
+   "hasta": [
+    5,
+    0.1
+   ],
+   "cx": 540,
+   "cy": 1430
+  }
+ ]
+}

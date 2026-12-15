@@ -63,3 +63,56 @@ pantalla("pantalla_generica", [("yo", "hazme un anuncio", None),
 pantalla("pantalla_buena", [("yo", "Eres experto en anuncios para una cafetería en Bogotá. Escribe 3 anuncios para Meta del combo desayuno. En tabla: titular, texto y botón.", None),
                             ("ia", "1 · ¿Arrancas sin desayunar? · Café + pan de bono por $12.900 · Pedir ahora", "#5be3a5"),
                             ("ia", "2 · Tu mañana empieza aquí · Combo listo en 5 min · Reservar", "#5be3a5")])
+
+# ---- video de creativos (Meta): panel con 1 anuncio vs. varios creativos, y 3 celulares ----
+def panel(nombre, filas, linea, col_linea):
+    W, H = 1600, 1000; im = Image.new("RGB", (W, H), "#17181d"); d = ImageDraw.Draw(im)
+    d.rectangle((0, 0, 330, H), fill="#111216"); d.text((40, 50), "Panel de anuncios", font=f(FB, 30), fill="#e8e6e3")
+    for i, t in enumerate(["Campañas", "Creativos", "Públicos", "Resultados"]):
+        rr(d, (24, 140 + i * 70, 306, 196 + i * 70), 14, "#24252c" if i == 1 else None); d.text((48, 152 + i * 70), t, font=f(FS, 28), fill="#c9c6c0")
+    d.text((400, 60), "Creativos activos", font=f(FB, 40), fill="#f1efea")
+    rr(d, (400, 130, 1520, 430), 22, "#1e2027")
+    pts = [(440 + k * (1040 / (len(linea) - 1)), 400 - v * 240) for k, v in enumerate(linea)]
+    d.line(pts, fill=col_linea, width=7, joint="curve")
+    for p in pts: d.ellipse((p[0] - 8, p[1] - 8, p[0] + 8, p[1] + 8), fill=col_linea)
+    y = 470
+    for txt, tag, col in filas:
+        rr(d, (400, y, 1520, y + 74), 16, "#202229"); rr(d, (420, y + 12, 470, y + 62), 10, col)
+        d.text((495, y + 18), txt, font=f(FS, 30), fill="#e9e6e1")
+        tw = d.textlength(tag, font=f(FB, 24)); rr(d, (1500 - tw - 40, y + 18, 1500, y + 56), 19, None, outline=col, w=3)
+        d.text((1500 - tw - 20, y + 23), tag, font=f(FB, 24), fill=col); y += 88
+    im.save(f"{D}/{nombre}.png")
+
+panel("panel_uno", [("Anuncio único · imagen", "POCAS SEÑALES", "#ff5a6a")], [0.12, 0.15, 0.13, 0.16, 0.14, 0.15, 0.13], "#ff5a6a")
+panel("panel_varios", [("Gancho: ¿Tu café se enfría?", "APRENDIENDO", "#2f6bff"), ("Carrusel: 3 combos", "ENCONTRÓ PÚBLICO", "#18b26b"),
+                       ("Video: así lo preparamos", "ENCONTRÓ PÚBLICO", "#18b26b"), ("Imagen: oferta de hoy", "APRENDIENDO", "#ff8a1f"),
+                       ("Gancho: antes de las 9", "ENCONTRÓ PÚBLICO", "#18b26b")], [0.1, 0.18, 0.27, 0.42, 0.55, 0.72, 0.9], "#2ee59d")
+
+def cel(nombre, fondo, acento, titulo, cuerpo, dibujo):
+    W, H = 540, 1080; im = Image.new("RGB", (W, H), fondo); d = ImageDraw.Draw(im)
+    d.text((W / 2, 70), "Patrocinado", font=f(FS, 24), fill="#ffffffaa", anchor="mm")
+    dibujo(d, W, H, acento)
+    y = 690
+    for l in titulo: d.text((W / 2, y), l, font=f(FB, 50), fill="white", anchor="mm"); y += 62
+    d.text((W / 2, y + 18), cuerpo, font=f(FS, 28), fill="#ffffffcc", anchor="mm")
+    rr(d, (90, 950, 450, 1025), 37, acento); d.text((W / 2, 988), "Ver más", font=f(FB, 32), fill="white", anchor="mm")
+    im.save(f"{D}/{nombre}.png")
+
+def taza(d, W, H, a):
+    d.ellipse((120, 560, 420, 600), fill="#00000055"); d.rounded_rectangle((150, 330, 390, 580), 40, fill="#f4efe6")
+    d.ellipse((340, 390, 450, 500), outline="#f4efe6", width=22); d.ellipse((165, 325, 375, 365), fill="#6b3d22")
+    for k in range(3): d.arc((200 + k * 50, 190, 250 + k * 50, 320), 200, 340, fill="#ffffff99", width=8)
+def carrusel(d, W, H, a):
+    for k, c in enumerate(("#ffd27a", "#ff9a6b", "#ffffff")):
+        x = 70 + k * 150; d.rounded_rectangle((x, 200 + k * 30, x + 250, 560 + k * 30), 28, fill=c, outline="#00000033", width=4)
+    for k in range(3): d.ellipse((235 + k * 30, 625, 251 + k * 30, 641), fill="white" if k == 0 else "#ffffff66")
+def publico(d, W, H, a):
+    for r, al in ((230, "33"), (165, "55"), (100, "88")): d.ellipse((270 - r, 400 - r, 270 + r, 400 + r), outline="#ffffff" + al, width=10)
+    for k in range(14):
+        import math as m; t = k * 0.45; rr_ = 60 + (k * 37) % 170
+        x, y = 270 + rr_ * m.cos(t), 400 + rr_ * m.sin(t); d.ellipse((x - 14, y - 14, x + 14, y + 14), fill="white")
+
+cel("cel_gancho", "#1b3fd6", "#2f6bff", ["¿Tu café se", "enfría antes", "de las 9?"], "Combo desayuno a domicilio", taza)
+cel("cel_carrusel", "#0f8f57", "#18b26b", ["Desliza y", "elige tu combo"], "Carrusel · 3 opciones", carrusel)
+cel("cel_amplio", "#d8620c", "#ff8a1f", ["Público", "amplio"], "El sistema encuentra a tu cliente", publico)
+print("ok creativos")
