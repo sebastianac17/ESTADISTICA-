@@ -1,5 +1,5 @@
 {
- "siguiente": 6,
+ "siguiente": 7,
  "historial": [
   {
    "id": "0000",
@@ -42,6 +42,13 @@
    "tema": "Qué es una skill de Claude",
    "angulo": "mito",
    "fecha": "2026-12-15 05:42 UTC"
+  },
+  {
+   "id": "0006",
+   "modulo": "Prompts",
+   "tema": "La estructura de un buen prompt",
+   "angulo": "tutorial",
+   "fecha": "2026-12-15 07:47 UTC"
   }
  ]
 }
