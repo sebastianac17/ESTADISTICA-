@@ -56,3 +56,10 @@ for e in ETQ:
     while d.textlength(e, font=f(FB, s)) > 540: s -= 2
     d.text((300, 70), e, font=f(FB, s), fill="#23232b", anchor="mm"); im.save(f"{D}/etq_{e}.png")
 print("ok", len(os.listdir(D)))
+
+# ---- video de prompts: respuesta genérica vs. respuesta lista ----
+pantalla("pantalla_generica", [("yo", "hazme un anuncio", None),
+                               ("ia", "¡Claro! Aquí tienes un anuncio: Descubre nuestros productos de calidad. Tenemos lo que necesitas al mejor precio. ¡No esperes más y visítanos hoy!", "#ff5a6a")])
+pantalla("pantalla_buena", [("yo", "Eres experto en anuncios para una cafetería en Bogotá. Escribe 3 anuncios para Meta del combo desayuno. En tabla: titular, texto y botón.", None),
+                            ("ia", "1 · ¿Arrancas sin desayunar? · Café + pan de bono por $12.900 · Pedir ahora", "#5be3a5"),
+                            ("ia", "2 · Tu mañana empieza aquí · Combo listo en 5 min · Reservar", "#5be3a5")])

@@ -36,7 +36,7 @@ const Captions: React.FC<{ t: number }> = ({ t }) => {
   const ph = PHRASES.find((p, i) => t >= p[0].a - 0.08 && t < (PHRASES[i + 1]?.[0].a ?? 99) - 0.08 && t < p[p.length - 1].b + 0.6);
   if (!ph) return null;
   const k = springA((t - ph[0].a + 0.08) * 30, 0.5, 0.7);
-  return <div style={{ position: "absolute", top: 300, left: 80, right: 80, textAlign: "center", fontFamily: FONT, fontSize: 64, lineHeight: 1.22, opacity: clamp(k * 1.5), transform: `translateY(${(1 - k) * 12}px)` }}>
+  return <div style={{ position: "absolute", top: 290, left: 60, right: 60, padding: "16px 12px 20px", borderRadius: 32, background: "rgba(5,8,20,0.55)", backdropFilter: "blur(10px)", boxShadow: "0 10px 40px rgba(0,0,0,0.35)", textAlign: "center", fontFamily: FONT, fontSize: 64, lineHeight: 1.22, opacity: clamp(k * 1.5), transform: `translateY(${(1 - k) * 12}px)` }}>
     {ph.map((w, i) => {
       const said = t >= w.a - 0.04; const hot = HOT.has(norm(w.t)); const box = hot && said && t < w.b + 0.5;
       return <span key={i} style={{ position: "relative", display: "inline-block", margin: "0 9px", fontWeight: said ? 800 : 500, color: said ? "#ffffff" : "rgba(220,225,245,0.55)", textShadow: "0 3px 14px rgba(0,0,0,0.75)" }}>
@@ -99,7 +99,7 @@ const Marcador: React.FC<{ t: number; id: string; a: number; b: number; n: strin
     <div style={{ position: "absolute", top: ly, left: lx, transform: `translateX(-50%) scale(${0.6 + 0.4 * cd})`, transformOrigin: "center top", opacity: clamp(cd * 1.5), textAlign: "center",
       padding: "16px 26px", borderRadius: 20, background: "rgba(8,12,28,0.82)", border: `3px solid ${col}`, boxShadow: `0 10px 40px rgba(0,0,0,0.5), 0 0 24px ${col}55`, backdropFilter: "blur(6px)" }}>
       <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 44, color: "#fff", whiteSpace: "nowrap" }}>{titulo}</div>
-      <div style={{ fontFamily: FONT, fontWeight: 700, fontSize: 30, color: "#b9c8ff", whiteSpace: "nowrap" }}>{sub}</div>
+      <div style={{ fontFamily: FONT, fontWeight: 700, fontSize: 32, lineHeight: 1.25, color: "#d6e0ff", maxWidth: 820, whiteSpace: sub.length > 34 ? "normal" : "nowrap", marginTop: 4 }}>{sub}</div>
     </div>
   </AbsoluteFill>;
 };
@@ -111,7 +111,8 @@ export const Atom: React.FC = () => {
   const frame = useCurrentFrame(); const t = frame / FPS;
   const [h] = useState(() => delayRender("fonts")); const [ready, setReady] = useState(false);
   useEffect(() => { fontsReady.then(() => { setReady(true); continueRender(h); }); }, [h]);
-  const w = (s: string) => WORDS.find((x) => x.t.replace(/[.,]/g, "") === s)?.a ?? 0;
+  const nw = (s: string) => s.replace(/[.,:;¿?¡!…]/g, "").toLowerCase();
+  const w = (s: string) => WORDS.find((x) => nw(x.t) === nw(s))?.a ?? 0;
   const dark = prog(t, CTA_T0 + 0.2, CTA_T0 + 1.2) * 0.62;
   return (
     <AbsoluteFill style={{ background: "#05060c" }}>
@@ -120,12 +121,8 @@ export const Atom: React.FC = () => {
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(4,6,16,0.75) 0%, rgba(4,6,16,0.0) 30%)" }} />
       <AbsoluteFill style={{ background: `rgba(4,6,16,${dark})` }} />
       {ready && <>
-        <Sello t={t} a={w("programa")} b={L[1].a - 0.1} txt="MITO" col={K.red} rot={-8} />
-        <Sello t={t} a={w("Falso")} b={L[2].a - 0.2} txt="REALIDAD" col={K.green} rot={6} />
-        <Marcador t={t} id="m1" a={L[2].a + 1.9} b={L[4].a + 0.2} n="1" titulo="SKILL.md" sub="Instrucciones paso a paso" cx={540} cy={1180} />
-        <Marcador t={t} id="m2" a={L[3].a + 1.1} b={L[4].a + 0.2} n="2" titulo="scripts/" sub="Automatiza tareas" col="#18a86e" cx={225} cy={1330} />
-        <Marcador t={t} id="m3" a={L[3].a + 1.5} b={L[4].a + 0.2} n="3" titulo="plantillas/" sub="Mismo formato" col="#ff8a1f" cx={855} cy={1330} />
-        <Marcador t={t} id="m4" a={L[4].a + 2.4} b={L[5].a + 0.6} n="✓" titulo="anuncios-meta" sub="Solo abre la que necesita" col={K.green} cx={600} cy={1180} />
+        {(SP.sellos ?? []).map((x: any, k: number) => <Sello key={"s" + k} t={t} a={w(x.desde)} b={L[x.hasta[0]].a + x.hasta[1]} txt={x.txt} col={x.col} rot={x.rot ?? 0} />)}
+        {(SP.marcadores ?? []).map((m: any) => <Marcador key={m.id} t={t} id={m.id} a={L[m.desde[0]].a + m.desde[1]} b={L[m.hasta[0]].a + m.hasta[1]} n={m.n} titulo={m.titulo} sub={m.sub} col={m.col} cx={m.cx} cy={m.cy} />)}
         <Brand t={t} /><Captions t={t} /><CtaCard t={t} />
       </>}
       <Grain frame={frame} />

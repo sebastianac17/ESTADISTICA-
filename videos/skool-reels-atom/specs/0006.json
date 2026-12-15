@@ -1,0 +1,132 @@
+{
+ "id": "0006",
+ "formato": "atom",
+ "modulo": "Prompts",
+ "tema": "La estructura de un buen prompt",
+ "angulo": "tutorial",
+ "voz": "eleven",
+ "destacar": [
+  "genéricas,",
+  "prompt.",
+  "tres",
+  "Rol",
+  "contexto.",
+  "tarea",
+  "objetivo",
+  "formato.",
+  "listo",
+  "plantillas"
+ ],
+ "pronunciacion": {
+  "Skool": "skul",
+  "IA": "i a",
+  "prompt": "promt",
+  "prompts": "promts"
+ },
+ "lineas": [
+  {
+   "texto": "Si la IA te da respuestas genéricas, el problema no es la IA: es tu prompt.",
+   "toma": "gancho"
+  },
+  {
+   "texto": "Un buen prompt tiene tres piezas.",
+   "toma": "tres"
+  },
+  {
+   "texto": "Uno: rol y contexto. Quién es y para quién trabaja.",
+   "toma": "p1"
+  },
+  {
+   "texto": "Dos: la tarea exacta, con un objetivo claro.",
+   "toma": "p2"
+  },
+  {
+   "texto": "Tres: el formato. Lista, tabla o un texto corto.",
+   "toma": "p3"
+  },
+  {
+   "texto": "Con esas tres piezas, la misma IA te entrega algo listo para usar.",
+   "toma": "resultado"
+  },
+  {
+   "texto": "En Imperio IA, en Skool, tienes plantillas de prompts para tu negocio. Únete hoy: toca el botón de abajo.",
+   "toma": "cta"
+  }
+ ],
+ "historia": "prompts",
+ "sellos": [
+  {
+   "txt": "GENÉRICO",
+   "col": "#ff3b4e",
+   "rot": -7,
+   "desde": "genéricas,",
+   "hasta": [
+    1,
+    -0.1
+   ]
+  },
+  {
+   "txt": "LISTO ✓",
+   "col": "#2ee59d",
+   "rot": 5,
+   "desde": "listo",
+   "hasta": [
+    6,
+    -0.15
+   ]
+  }
+ ],
+ "marcadores": [
+  {
+   "id": "m1",
+   "n": "1",
+   "titulo": "Rol + contexto",
+   "sub": "“Eres experto en anuncios para una cafetería en Bogotá”",
+   "col": "#2f6bff",
+   "desde": [
+    2,
+    0.7
+   ],
+   "hasta": [
+    3,
+    -0.1
+   ],
+   "cx": 540,
+   "cy": 1430
+  },
+  {
+   "id": "m2",
+   "n": "2",
+   "titulo": "Tarea",
+   "sub": "“Escribe 3 anuncios para Meta del combo desayuno”",
+   "col": "#18b26b",
+   "desde": [
+    3,
+    0.7
+   ],
+   "hasta": [
+    4,
+    -0.1
+   ],
+   "cx": 540,
+   "cy": 1430
+  },
+  {
+   "id": "m3",
+   "n": "3",
+   "titulo": "Formato",
+   "sub": "“En tabla: titular, texto y botón”",
+   "col": "#ff8a1f",
+   "desde": [
+    4,
+    0.7
+   ],
+   "hasta": [
+    5,
+    0.1
+   ],
+   "cx": 540,
+   "cy": 1430
+  }
+ ]
+}
