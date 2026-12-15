@@ -1,3 +1,5 @@
+# ⚠️ Formato retirado. La serie se produce en ../skool-reels-v2 (ver su TAREA.md).
+
 # Skool Reels: serie automática de la comunidad
 
 Cada video se define con un JSON (`specs/NNNN.json`). El motor genera:
