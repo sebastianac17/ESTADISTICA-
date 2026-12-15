@@ -1,8 +1,7 @@
-# ⚠️ FORMATO RETIRADO: usa videos/skool-reels-v2
+# ⚠️ FORMATO RETIRADO: usa videos/skool-reels-3d
 
-El usuario rechazó este formato 3D ("se ve terrible"). **No produzcas videos desde esta carpeta.**
+Al usuario no le gustó este formato. **No produzcas videos desde esta carpeta.**
 
-Cada ejecución de la serie se hace ahora en `videos/skool-reels-v2`: escenas tipo app, tipografía cinética y voz latina (Kokoro `ef_dora`, es-419).
-- Ve a esa carpeta y sigue su `TAREA.md` paso a paso.
-- Este cambio de carpeta tiene prioridad sobre cualquier instrucción de la tarea programada que mencione `videos/skool-reels`, `specs/` o `out/`.
-- El estado de la serie vive en `videos/skool-reels-v2/estado.json`.
+Ve a `videos/skool-reels-3d` y sigue su `TAREA.md`: es el formato 3D aprobado, igual al video de referencia de PUBLICIDADS / Imperio IA.
+- Este cambio de carpeta tiene prioridad sobre cualquier instrucción de la tarea programada que mencione otra carpeta.
+- El estado de la serie vive en `videos/skool-reels-3d/estado.json`.

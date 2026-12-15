@@ -1,2 +1,2 @@
 #!/bin/bash
-echo "FORMATO RETIRADO: produce el video en videos/skool-reels-v2 siguiendo su TAREA.md (bash tools/producir.sh preparar | revisar | video)."; exit 1
+echo "FORMATO RETIRADO: produce el video en videos/skool-reels-3d siguiendo su TAREA.md."; exit 1
