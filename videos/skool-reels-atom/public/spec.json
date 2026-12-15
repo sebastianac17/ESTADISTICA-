@@ -1,75 +1,73 @@
 {
- "id": "0006",
+ "id": "0007",
  "formato": "atom",
- "modulo": "Prompts",
- "tema": "La estructura de un buen prompt",
- "angulo": "tutorial",
+ "modulo": "Anuncios",
+ "tema": "En Meta, tu creativo es tu nueva segmentación",
+ "angulo": "tendencia",
  "voz": "eleven",
+ "historia": "creativos",
  "destacar": [
-  "genéricas,",
-  "prompt.",
-  "tres",
-  "Rol",
-  "contexto.",
-  "tarea",
-  "objetivo",
-  "formato.",
-  "listo",
-  "plantillas"
+  "Meta,",
+  "segmentación.",
+  "creativo",
+  "solo",
+  "ganchos",
+  "formatos",
+  "amplio,",
+  "señales,",
+  "cliente.",
+  "creativos"
  ],
  "pronunciacion": {
   "Skool": "skul",
-  "IA": "i a",
-  "prompt": "promt",
-  "prompts": "promts"
+  "IA": "i a"
  },
  "lineas": [
   {
-   "texto": "Si la IA te da respuestas genéricas, el problema no es la IA: es tu prompt.",
+   "texto": "En Meta, tu anuncio ya es tu segmentación.",
    "toma": "gancho"
   },
   {
-   "texto": "Un buen prompt tiene tres piezas.",
-   "toma": "tres"
+   "texto": "El sistema lee tu creativo y decide a quién mostrarlo. Por eso, un solo anuncio no alcanza.",
+   "toma": "sistema"
   },
   {
-   "texto": "Uno: rol y contexto. Quién es y para quién trabaja.",
+   "texto": "Uno: ganchos distintos para cada tipo de cliente.",
    "toma": "p1"
   },
   {
-   "texto": "Dos: la tarea exacta, con un objetivo claro.",
+   "texto": "Dos: formatos variados. Video, carrusel e imagen.",
    "toma": "p2"
   },
   {
-   "texto": "Tres: el formato. Lista, tabla o un texto corto.",
+   "texto": "Tres: público amplio, para que el sistema aprenda.",
    "toma": "p3"
   },
   {
-   "texto": "Con esas tres piezas, la misma IA te entrega algo listo para usar.",
+   "texto": "Más creativos le dan más señales, y tu anuncio encuentra a su cliente.",
    "toma": "resultado"
   },
   {
-   "texto": "En Imperio IA, en Skool, tienes plantillas de prompts para tu negocio. Únete hoy: toca el botón de abajo.",
+   "texto": "En Imperio IA, en Skool, aprendes a crear estos creativos con IA. Únete hoy: toca el botón de abajo.",
    "toma": "cta"
   }
  ],
- "historia": "prompts",
  "sellos": [
   {
-   "txt": "GENÉRICO",
+   "txt": "POCAS SEÑALES",
    "col": "#ff3b4e",
    "rot": -7,
-   "desde": "genéricas,",
+   "desde": "solo",
    "hasta": [
-    1,
+    2,
     -0.1
    ]
   },
   {
-   "txt": "LISTO ✓",
+   "txt": "ENCONTRÓ CLIENTE ✓",
    "col": "#2ee59d",
    "rot": 5,
-   "desde": "listo",
+   "desde": "encuentra",
    "hasta": [
     6,
     -0.15
@@ -80,8 +78,8 @@
   {
    "id": "m1",
    "n": "1",
-   "titulo": "Rol + contexto",
-   "sub": "“Eres experto en anuncios para una cafetería en Bogotá”",
+   "titulo": "Ganchos distintos",
+   "sub": "“¿Tu café se enfría antes de las 9?”",
    "col": "#2f6bff",
    "desde": [
     2,
@@ -92,13 +90,13 @@
     -0.1
    ],
    "cx": 540,
-   "cy": 1430
+   "cy": 1560
   },
   {
    "id": "m2",
    "n": "2",
-   "titulo": "Tarea",
-   "sub": "“Escribe 3 anuncios para Meta del combo desayuno”",
+   "titulo": "Formatos variados",
+   "sub": "Video · carrusel · imagen",
    "col": "#18b26b",
    "desde": [
     3,
@@ -109,13 +107,13 @@
     -0.1
    ],
    "cx": 540,
-   "cy": 1430
+   "cy": 1560
   },
   {
    "id": "m3",
    "n": "3",
-   "titulo": "Formato",
-   "sub": "“En tabla: titular, texto y botón”",
+   "titulo": "Público amplio",
+   "sub": "Sin cerrar edades ni intereses: el sistema aprende",
    "col": "#ff8a1f",
    "desde": [
     4,
@@ -126,7 +124,7 @@
     0.1
    ],
    "cx": 540,
-   "cy": 1430
+   "cy": 1560
   }
  ]
 }

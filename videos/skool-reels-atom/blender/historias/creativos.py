@@ -35,7 +35,7 @@ for g, tl in zip(PLACAS, (t2, t3, t4)):
 bpy.ops.mesh.primitive_torus_add(major_radius=0.1, minor_radius=0.003, location=(0.25, -0.24, 0.754)); ring = bpy.context.object; ring.name = "anillo"
 rm = mat("anillo", (0.02, 0.01, 0.005), 0.3, emis=(1.0, 0.5, 0.12), es=0.0); ring.data.materials.append(rm)
 rs = rm.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"]
-for s_, tt, e in ((0.001, 0, 0.0), (0.001, t4 + 0.69, 0.0), (0.2, t4 + 0.7, 0.0), (0.3, t4 + 0.8, 18.0), (2.4, t4 + 2.4, 12.0), (3.4, t4 + 3.0, 0.0)):
+for s_, tt, e in ((0.001, 0, 0.0), (0.001, t4 + 0.69, 0.0), (0.2, t4 + 0.7, 0.0), (0.3, t4 + 0.8, 18.0), (2.4, t4 + 2.4, 12.0), (3.4, t4 + 3.0, 0.0), (0.001, t4 + 3.05, 0.0)):
     key(ring, "scale", tt, Vector((s_, s_, 1))); key(rs, "default_value", tt, e)
 
 mfac = mx.inputs["Fac"]; key(mfac, "default_value", t5 + 0.9, 0.0); key(mfac, "default_value", t5 + 1.3, 1.0)
