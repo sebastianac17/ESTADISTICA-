@@ -1,5 +1,5 @@
 {
- "siguiente": 4,
+ "siguiente": 5,
  "historial": [
   {
    "id": "0000",
@@ -28,6 +28,13 @@
    "tema": "Qué es una API",
    "angulo": "comparacion",
    "fecha": "2026-12-15 02:35 UTC"
+  },
+  {
+   "id": "0004",
+   "modulo": "Inteligencia Artificial",
+   "tema": "Qué es un LLM",
+   "angulo": "resultado",
+   "fecha": "2026-12-15 03:31 UTC"
   }
  ]
 }
