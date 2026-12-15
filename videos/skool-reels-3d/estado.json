@@ -1,5 +1,5 @@
 {
- "siguiente": 3,
+ "siguiente": 4,
  "historial": [
   {
    "id": "0000",
@@ -21,6 +21,13 @@
    "tema": "Qué es una landing page que convierte",
    "angulo": "error",
    "fecha": "2026-12-15 01:42 UTC"
+  },
+  {
+   "id": "0003",
+   "modulo": "Programación",
+   "tema": "Qué es una API",
+   "angulo": "comparacion",
+   "fecha": "2026-12-15 02:35 UTC"
   }
  ]
 }
