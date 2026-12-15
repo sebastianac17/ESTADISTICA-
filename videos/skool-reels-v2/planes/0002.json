@@ -1,0 +1,279 @@
+{
+  "titulo": "Landing que vende",
+  "estilo": {
+    "base": "noche",
+    "colores": {
+      "acento": "#F5C95C",
+      "acentoTexto": "#0B0F1F"
+    }
+  },
+  "subtitulos": "linea",
+  "frases": [
+    {
+      "texto": "¿Mandas tus anuncios a tu *página de inicio?*",
+      "sinSubtitulos": true,
+      "escena": {
+        "tipo": "titular",
+        "etiqueta": "ERROR CARO",
+        "texto": "¿Mandas tus / anuncios a tu / *página / de inicio?*",
+        "icono": "mouse-pointer-click",
+        "en": [
+          "inicio"
+        ]
+      }
+    },
+    {
+      "texto": "Ese *error* te está costando *ventas* todos los días.",
+      "escena": {
+        "tipo": "ficha",
+        "titulo": "Página de inicio",
+        "icono": "house",
+        "etiqueta": "SIN FOCO",
+        "filas": [
+          [
+            "opciones",
+            "demasiadas",
+            true
+          ],
+          [
+            "foco",
+            "ninguno"
+          ],
+          [
+            "ventas",
+            "se escapan",
+            true
+          ]
+        ],
+        "en": [
+          "error",
+          "costando",
+          "ventas"
+        ]
+      }
+    },
+    {
+      "texto": "La solución no es tu página de inicio: es una *landing page.*",
+      "voz": "La solución no es tu página de inicio: es una lánding page.",
+      "entrada": "semitono",
+      "escena": {
+        "tipo": "tachado",
+        "antes": "Página de inicio",
+        "despues": "Landing page",
+        "icono": "layout-template",
+        "en": [
+          "inicio",
+          "landing"
+        ]
+      }
+    },
+    {
+      "texto": "Tu web tiene *diez caminos.* Una landing tiene *uno solo.*",
+      "voz": "Tu web tiene diez caminos. Una lánding tiene uno solo.",
+      "escena": {
+        "tipo": "comparacion",
+        "izquierda": {
+          "titulo": "Tu web",
+          "texto": "menú, blog, contacto…",
+          "icono": "globe"
+        },
+        "derecha": {
+          "titulo": "Landing",
+          "texto": "una sola acción",
+          "icono": "target"
+        },
+        "en": [
+          "web",
+          "landing",
+          "solo"
+        ]
+      }
+    },
+    {
+      "texto": "Una landing que convierte tiene *4 piezas.*",
+      "voz": "Una lánding que convierte tiene 4 piezas.",
+      "sinSubtitulos": true,
+      "escena": {
+        "tipo": "titular",
+        "etiqueta": "ANATOMÍA",
+        "texto": "Una landing / que convierte / tiene *4 piezas*",
+        "icono": "layers",
+        "en": [
+          "piezas"
+        ]
+      }
+    },
+    {
+      "texto": "Un *titular* con promesa, *beneficios* claros, *prueba social* y *un solo botón.*",
+      "escena": {
+        "tipo": "lista",
+        "titulo": "Landing que vende",
+        "items": [
+          {
+            "texto": "Titular con promesa",
+            "icono": "heading"
+          },
+          {
+            "texto": "Beneficios claros",
+            "icono": "sparkles"
+          },
+          {
+            "texto": "Prueba social",
+            "icono": "star"
+          },
+          {
+            "texto": "Un solo botón",
+            "icono": "mouse-pointer-click"
+          }
+        ],
+        "en": [
+          "titular",
+          "beneficios",
+          "prueba",
+          "boton"
+        ]
+      }
+    },
+    {
+      "texto": "El anuncio *promete,* la landing *cumple* y el cliente *compra.*",
+      "voz": "El anuncio promete, la lánding cumple y el cliente compra.",
+      "escena": {
+        "tipo": "pasos",
+        "pasos": [
+          {
+            "texto": "El anuncio promete",
+            "icono": "megaphone"
+          },
+          {
+            "texto": "La landing cumple",
+            "icono": "layout-template"
+          },
+          {
+            "texto": "El cliente compra",
+            "icono": "shopping-cart"
+          }
+        ],
+        "en": [
+          "anuncio",
+          "cumple",
+          "compra"
+        ]
+      }
+    },
+    {
+      "texto": "Y piensa en el *celular:* ahí llega casi todo tu tráfico.",
+      "escena": {
+        "tipo": "movil",
+        "titulo": "Tu landing",
+        "subtitulo": "versión móvil",
+        "icono": "smartphone",
+        "pegatina": "¡Rápida!",
+        "contador": {
+          "desde": 0,
+          "hasta": 2480,
+          "etiqueta": "visitas hoy"
+        },
+        "en": [
+          "celular",
+          "llega",
+          "trafico"
+        ]
+      }
+    },
+    {
+      "texto": "Que cargue *rápido,* se lea *fácil* y el botón quede a mano.",
+      "escena": {
+        "tipo": "ficha",
+        "titulo": "Check móvil",
+        "icono": "gauge",
+        "etiqueta": "OBLIGATORIO",
+        "filas": [
+          [
+            "carga",
+            "rápida",
+            true
+          ],
+          [
+            "texto",
+            "grande"
+          ],
+          [
+            "botón",
+            "a la vista"
+          ]
+        ],
+        "en": [
+          "rapido",
+          "facil",
+          "mano"
+        ]
+      }
+    },
+    {
+      "texto": "¿Pensarás que necesitas *saber programar?* Para nada.",
+      "escena": {
+        "tipo": "objecion",
+        "texto": "necesitas saber programar",
+        "respuesta": "Para nada",
+        "en": [
+          "necesitas",
+          "nada"
+        ]
+      }
+    },
+    {
+      "texto": "Hoy la armas con *plantillas* e *IA* en una sola tarde.",
+      "entrada": "semitono",
+      "escena": {
+        "tipo": "chat",
+        "titulo": "Asistente IA",
+        "mensaje": "créame una landing para mi curso",
+        "respuesta": "¡Lista! Mírala:",
+        "movil": {
+          "titulo": "Mi curso",
+          "subtitulo": "inscríbete hoy",
+          "icono": "graduation-cap"
+        },
+        "pildora": "landing en 1 tarde",
+        "en": [
+          "armas",
+          "plantillas",
+          "IA",
+          "sola",
+          "tarde"
+        ]
+      }
+    },
+    {
+      "texto": "*Únete a mi comunidad* de Skool: plantillas listas y te guío paso a paso. Link en la bio.",
+      "voz": "Únete a mi comunidad de Skul: plantillas listas y te guío paso a paso. Link en la bio.",
+      "sinSubtitulos": true,
+      "escena": {
+        "tipo": "cta",
+        "verbo": "Únete a mi",
+        "palabra": "COMUNIDAD",
+        "texto": "en Skool · link en la bio / plantillas + guía",
+        "iconos": [
+          "users",
+          "layout-template",
+          "graduation-cap",
+          "rocket",
+          "check"
+        ],
+        "en": [
+          "comunidad",
+          "plantillas",
+          "paso"
+        ]
+      }
+    }
+  ],
+  "portada": {
+    "etiqueta": "WEB QUE VENDE",
+    "lineas": [
+      "TU WEB",
+      "*NO VENDE*"
+    ],
+    "icono": "layout-template"
+  }
+}

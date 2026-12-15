@@ -1,0 +1,854 @@
+{
+ "voz": "voz_landing.wav",
+ "motor": "silabas",
+ "velocidad": 1.0,
+ "duracion": 41.77,
+ "frases": [
+  {
+   "texto": "¿Mandas tus anuncios a tu página de inicio?",
+   "inicio": 0.02,
+   "fin": 2.5,
+   "palabras": [
+    {
+     "w": "¿Mandas",
+     "t": 0.02,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "tus",
+     "t": 0.33,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "anuncios",
+     "t": 0.54,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "a",
+     "t": 0.99,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "tu",
+     "t": 1.14,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "página",
+     "t": 1.35,
+     "clave": true,
+     "g": 0
+    },
+    {
+     "w": "de",
+     "t": 1.87,
+     "clave": true,
+     "g": 0
+    },
+    {
+     "w": "inicio?",
+     "t": 2.02,
+     "clave": true,
+     "g": 0
+    }
+   ]
+  },
+  {
+   "texto": "Ese error te está costando ventas todos los días.",
+   "inicio": 2.66,
+   "fin": 5.62,
+   "palabras": [
+    {
+     "w": "Ese",
+     "t": 2.66,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "error",
+     "t": 3.05,
+     "clave": true,
+     "g": 1
+    },
+    {
+     "w": "te",
+     "t": 3.44,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "está",
+     "t": 3.65,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "costando",
+     "t": 4.08,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "ventas",
+     "t": 4.58,
+     "clave": true,
+     "g": 2
+    },
+    {
+     "w": "todos",
+     "t": 4.96,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "los",
+     "t": 5.28,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "días.",
+     "t": 5.44,
+     "clave": false,
+     "g": -1
+    }
+   ]
+  },
+  {
+   "texto": "La solución no es tu página de inicio: es una landing page.",
+   "inicio": 5.78,
+   "fin": 9.07,
+   "palabras": [
+    {
+     "w": "La",
+     "t": 5.78,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "solución",
+     "t": 5.98,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "no",
+     "t": 6.39,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "es",
+     "t": 6.53,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "tu",
+     "t": 6.73,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "página",
+     "t": 6.93,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "de",
+     "t": 7.34,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "inicio:",
+     "t": 7.48,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "es",
+     "t": 8.03,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "una",
+     "t": 8.17,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "landing",
+     "t": 8.44,
+     "clave": true,
+     "g": 3
+    },
+    {
+     "w": "page.",
+     "t": 8.76,
+     "clave": true,
+     "g": 3
+    }
+   ]
+  },
+  {
+   "texto": "Tu web tiene diez caminos. Una landing tiene uno solo.",
+   "inicio": 9.22,
+   "fin": 12.24,
+   "palabras": [
+    {
+     "w": "Tu",
+     "t": 9.22,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "web",
+     "t": 9.44,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "tiene",
+     "t": 9.65,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "diez",
+     "t": 9.95,
+     "clave": true,
+     "g": 4
+    },
+    {
+     "w": "caminos.",
+     "t": 10.13,
+     "clave": true,
+     "g": 4
+    },
+    {
+     "w": "Una",
+     "t": 10.58,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "landing",
+     "t": 10.99,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "tiene",
+     "t": 11.29,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "uno",
+     "t": 11.62,
+     "clave": true,
+     "g": 5
+    },
+    {
+     "w": "solo.",
+     "t": 11.91,
+     "clave": true,
+     "g": 5
+    }
+   ]
+  },
+  {
+   "texto": "Una landing que convierte tiene 4 piezas.",
+   "inicio": 12.4,
+   "fin": 14.96,
+   "palabras": [
+    {
+     "w": "Una",
+     "t": 12.4,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "landing",
+     "t": 12.78,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "que",
+     "t": 13.11,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "convierte",
+     "t": 13.3,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "tiene",
+     "t": 13.87,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "4",
+     "t": 14.25,
+     "clave": true,
+     "g": 6
+    },
+    {
+     "w": "piezas.",
+     "t": 14.62,
+     "clave": true,
+     "g": 6
+    }
+   ]
+  },
+  {
+   "texto": "Un titular con promesa, beneficios claros, prueba social y un solo botón.",
+   "inicio": 15.12,
+   "fin": 19.36,
+   "palabras": [
+    {
+     "w": "Un",
+     "t": 15.12,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "titular",
+     "t": 15.38,
+     "clave": true,
+     "g": 7
+    },
+    {
+     "w": "con",
+     "t": 15.9,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "promesa,",
+     "t": 16.05,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "beneficios",
+     "t": 16.69,
+     "clave": true,
+     "g": 8
+    },
+    {
+     "w": "claros,",
+     "t": 17.37,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "prueba",
+     "t": 17.77,
+     "clave": true,
+     "g": 9
+    },
+    {
+     "w": "social",
+     "t": 18.07,
+     "clave": true,
+     "g": 9
+    },
+    {
+     "w": "y",
+     "t": 18.37,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "un",
+     "t": 18.52,
+     "clave": true,
+     "g": 10
+    },
+    {
+     "w": "solo",
+     "t": 18.67,
+     "clave": true,
+     "g": 10
+    },
+    {
+     "w": "botón.",
+     "t": 18.97,
+     "clave": true,
+     "g": 10
+    }
+   ]
+  },
+  {
+   "texto": "El anuncio promete, la landing cumple y el cliente compra.",
+   "inicio": 19.52,
+   "fin": 22.66,
+   "palabras": [
+    {
+     "w": "El",
+     "t": 19.52,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "anuncio",
+     "t": 19.73,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "promete,",
+     "t": 20.2,
+     "clave": true,
+     "g": 11
+    },
+    {
+     "w": "la",
+     "t": 20.85,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "landing",
+     "t": 20.99,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "cumple",
+     "t": 21.3,
+     "clave": true,
+     "g": 12
+    },
+    {
+     "w": "y",
+     "t": 21.63,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "el",
+     "t": 21.81,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "cliente",
+     "t": 21.96,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "compra.",
+     "t": 22.31,
+     "clave": true,
+     "g": 13
+    }
+   ]
+  },
+  {
+   "texto": "Y piensa en el celular: ahí llega casi todo tu tráfico.",
+   "inicio": 22.82,
+   "fin": 26.04,
+   "palabras": [
+    {
+     "w": "Y",
+     "t": 22.82,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "piensa",
+     "t": 23.07,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "en",
+     "t": 23.34,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "el",
+     "t": 23.47,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "celular:",
+     "t": 23.6,
+     "clave": true,
+     "g": 14
+    },
+    {
+     "w": "ahí",
+     "t": 24.17,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "llega",
+     "t": 24.43,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "casi",
+     "t": 24.74,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "todo",
+     "t": 25.05,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "tu",
+     "t": 25.36,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "tráfico.",
+     "t": 25.54,
+     "clave": false,
+     "g": -1
+    }
+   ]
+  },
+  {
+   "texto": "Que cargue rápido, se lea fácil y el botón quede a mano.",
+   "inicio": 26.19,
+   "fin": 29.29,
+   "palabras": [
+    {
+     "w": "Que",
+     "t": 26.19,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "cargue",
+     "t": 26.44,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "rápido,",
+     "t": 26.72,
+     "clave": true,
+     "g": 15
+    },
+    {
+     "w": "se",
+     "t": 27.34,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "lea",
+     "t": 27.48,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "fácil",
+     "t": 27.62,
+     "clave": true,
+     "g": 16
+    },
+    {
+     "w": "y",
+     "t": 27.9,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "el",
+     "t": 28.04,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "botón",
+     "t": 28.18,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "quede",
+     "t": 28.52,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "a",
+     "t": 28.83,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "mano.",
+     "t": 28.97,
+     "clave": false,
+     "g": -1
+    }
+   ]
+  },
+  {
+   "texto": "¿Pensarás que necesitas saber programar? Para nada.",
+   "inicio": 29.45,
+   "fin": 32.24,
+   "palabras": [
+    {
+     "w": "¿Pensarás",
+     "t": 29.45,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "que",
+     "t": 29.99,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "necesitas",
+     "t": 30.13,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "saber",
+     "t": 30.76,
+     "clave": true,
+     "g": 17
+    },
+    {
+     "w": "programar?",
+     "t": 31.12,
+     "clave": true,
+     "g": 17
+    },
+    {
+     "w": "Para",
+     "t": 31.55,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "nada.",
+     "t": 31.92,
+     "clave": false,
+     "g": -1
+    }
+   ]
+  },
+  {
+   "texto": "Hoy la armas con plantillas e IA en una sola tarde.",
+   "inicio": 32.4,
+   "fin": 35.34,
+   "palabras": [
+    {
+     "w": "Hoy",
+     "t": 32.4,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "la",
+     "t": 32.62,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "armas",
+     "t": 32.77,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "con",
+     "t": 33.14,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "plantillas",
+     "t": 33.29,
+     "clave": true,
+     "g": 18
+    },
+    {
+     "w": "e",
+     "t": 33.76,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "IA",
+     "t": 33.98,
+     "clave": true,
+     "g": 19
+    },
+    {
+     "w": "en",
+     "t": 34.13,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "una",
+     "t": 34.28,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "sola",
+     "t": 34.6,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "tarde.",
+     "t": 34.97,
+     "clave": false,
+     "g": -1
+    }
+   ]
+  },
+  {
+   "texto": "Únete a mi comunidad de Skool: plantillas listas y te guío paso a paso. Link en la bio.",
+   "inicio": 35.5,
+   "fin": 40.29,
+   "palabras": [
+    {
+     "w": "Únete",
+     "t": 35.5,
+     "clave": true,
+     "g": 20
+    },
+    {
+     "w": "a",
+     "t": 36.06,
+     "clave": true,
+     "g": 20
+    },
+    {
+     "w": "mi",
+     "t": 36.2,
+     "clave": true,
+     "g": 20
+    },
+    {
+     "w": "comunidad",
+     "t": 36.34,
+     "clave": true,
+     "g": 20
+    },
+    {
+     "w": "de",
+     "t": 37.12,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "Skool:",
+     "t": 37.26,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "plantillas",
+     "t": 37.44,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "listas",
+     "t": 37.87,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "y",
+     "t": 38.18,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "te",
+     "t": 38.35,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "guío",
+     "t": 38.49,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "paso",
+     "t": 38.68,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "a",
+     "t": 39.03,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "paso.",
+     "t": 39.18,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "Link",
+     "t": 39.67,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "en",
+     "t": 39.83,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "la",
+     "t": 39.97,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "bio.",
+     "t": 40.11,
+     "clave": false,
+     "g": -1
+    }
+   ]
+  }
+ ]
+}
