@@ -74,7 +74,7 @@ const IconoScene: React.FC<{ e: Escena; u: number; d: number; t: number; hook: b
     </group>
     <Glow pos={[0, 0.2, -0.8]} s={3.4} o={0.35} />
     {labels.map((l, i) => { const a = (i / labels.length) * Math.PI * 2 + u * 0.5; const k = pop(u, 0.4 + i * 0.25); return k > 0.01 &&
-      <Label key={l} txt={l} pos={[Math.cos(a) * 1.55, 0.2 + Math.sin(a * 2) * 0.15 + (i % 2 ? 0.75 : -0.55), Math.sin(a) * 0.6 + 0.4]} w={1.3 * k} col={P.gold} />; })}
+      <Label key={l} txt={l} pos={[Math.cos(a) * 1.05, 0.2 + Math.sin(a * 2) * 0.15 + (i % 2 ? 0.75 : -0.55), Math.sin(a) * 0.6 + 0.4]} w={1.3 * k} col={P.gold} />; })}
     {hook && u > land && u < land + 1.2 && <Sparks u={u - land} />}
   </Studio>;
 };
@@ -88,7 +88,7 @@ const nodeGeo = new RoundedBoxGeometry(1.5, 0.42, 0.22, 4, 0.1);
 const FlujoScene: React.FC<{ e: Escena; u: number; d: number; t: number }> = ({ e, u, d, t }) => {
   const nodos: string[] = e.nodos; const arbol = (e.forma ?? (nodos.length > 2 ? "arbol" : "linea")) === "arbol";
   const pos: V3[] = arbol ? [[0, 1.5, 0], ...nodos.slice(1).map((_, i, a) => [a.length === 1 ? 0 : -1.1 + (2.2 * i) / (a.length - 1), -0.6 + (a.length > 3 ? (i % 2) * -0.5 : 0), 0] as V3)]
-    : nodos.map((_, i) => [Math.sin(i * 1.3) * 0.5, 1.6 - (3.2 * i) / Math.max(1, nodos.length - 1), 0] as V3);
+    : nodos.map((_, i) => [Math.sin(i * 1.3) * 0.5, 1.55 - (2.75 * i) / Math.max(1, nodos.length - 1), 0] as V3);
   const edges = arbol ? nodos.slice(1).map((_, i) => [0, i + 1]) : nodos.slice(1).map((_, i) => [i, i + 1]);
   const curves = useMemo(() => edges.map(([a, b]) => new THREE.CatmullRomCurve3([new THREE.Vector3(...pos[a]).add(new THREE.Vector3(0, -0.22, 0)), new THREE.Vector3(pos[a][0], (pos[a][1] + pos[b][1]) / 2, 0.1), new THREE.Vector3(pos[b][0], (pos[a][1] + pos[b][1]) / 2, 0.1), new THREE.Vector3(...pos[b]).add(new THREE.Vector3(0, 0.22, 0))])), [JSON.stringify(pos)]);
   return <Studio t={t} blueprint><group position={[0, 0.35, 0]}>
@@ -130,10 +130,9 @@ const CapasScene: React.FC<{ e: Escena; u: number; d: number; t: number }> = ({ 
     <group rotation={[0, -0.5 + u * 0.08, 0]}>
       {capas.map((c, i) => { const y = (i - (n - 1) / 2) * (0.2 + sep * 0.55); const k = pop(u, 0.1 + i * 0.18); return k > 0.01 && <group key={i} position={[0, y, 0]} scale={[k, 1, k]}>
         <mesh geometry={g} castShadow><meshPhysicalMaterial color={cols[i % cols.length]} roughness={0.3} clearcoat={1} transparent opacity={0.92} emissive={cols[i % cols.length]} emissiveIntensity={0.08} /></mesh>
-        <mesh position={[0, 0.075, 0]} rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[1.9, 0.38]} /><meshBasicMaterial map={textTex(c, P.ink, 70)} transparent toneMapped={false} /></mesh>
+        <mesh position={[0, 0.075, 0]} rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[1.9, 0.38]} /><meshBasicMaterial map={textTex(c, P.ink, 120)} transparent toneMapped={false} /></mesh>
       </group>; })}
     </group>
-    {sep > 0.5 && capas.map((c, i) => { const y = (i - (n - 1) / 2) * (0.2 + sep * 0.55); return <Label key={c} txt={`${n - i}. ${c}`} pos={[0, y + 0.32, 1.0]} w={1.5} o={prog(u, 1.4 + i * 0.15, 1.8 + i * 0.15)} col={P.gold} />; }).reverse()}
   </Studio>;
 };
 

@@ -9,7 +9,7 @@ m = M[n % len(M)]; r = n // len(M); tema = m["temas"][r % len(m["temas"])]; ang 
 info = {"n": n, "id": f"{n:04d}", "modulo": m["nombre"], "modulo_id": m["id"], "ronda": r + 1, "tema": tema, "angulo": ang["id"], "guia_angulo": ang["guia"],
         "vuelta_tema": r // len(m["temas"]) + 1}
 if "--avanzar" in sys.argv:
-    E["historial"].append({**{k: info[k] for k in ("id", "modulo", "tema", "angulo")}, "fecha": datetime.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC")})
+    E["historial"].append({**{k: info[k] for k in ("id", "modulo", "tema", "angulo")}, "fecha": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")})
     E["siguiente"] = n + 1; json.dump(E, open("estado.json", "w"), ensure_ascii=False, indent=1); print("avanzado a", n + 1)
 else:
     print(json.dumps(info, ensure_ascii=False, indent=1))

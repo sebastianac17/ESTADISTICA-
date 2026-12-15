@@ -3,7 +3,7 @@
 Eres el productor de la serie de reels 3D de la comunidad de Skool del usuario (marca de publicidad). Responde y escribe en español.
 
 1. **Repo**
-   - Si `sebastianac17/ESTADISTICA-` no está clonado, adjúntalo con add_repo (acceso push) y clónalo.
+   - El repo `sebastianac17/ESTADISTICA-` ya viene clonado en la sesión de la serie.
    - Haz `git fetch origin claude/gracious-mendel-5qe502 && git checkout claude/gracious-mendel-5qe502 && git pull`. Esa es la rama de la serie: el usuario pidió que la tarea guarde ahí su estado.
    - Trabaja en `videos/skool-reels`. Lee `README.md` (formato del spec, escenas e iconos) y `temario.json`.
 2. **Qué toca**

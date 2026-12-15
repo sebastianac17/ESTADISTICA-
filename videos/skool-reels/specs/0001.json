@@ -1,0 +1,28 @@
+{
+ "id": "0001",
+ "modulo": "Automatizaciones",
+ "tema": "Qué es un webhook",
+ "angulo": "curiosidad",
+ "voz": "em_alex",
+ "titulo": { "kicker": "AUTOMATIZACIONES", "main": "¿Qué es un webhook?" },
+ "destacar": ["webhook", "webhooks", "segundos", "instante", "aviso", "n8n", "Make", "Skool", "únete"],
+ "pronunciacion": { "webhook": "uébjuk", "webhooks": "uébjuks", "polling": "póling", "n8n": "ene ocho ene", "Make": "méik", "CRM": "ce erre eme", "JSON": "yéison", "URL": "u erre ele", "Skool": "skul" },
+ "lineas": [
+  { "texto": "¿Cómo sabe tu sistema, en segundos, que alguien acaba de pagarte, sin que nadie lo revise?",
+    "escena": { "tipo": "icono", "icono": "rayo", "etiquetas": ["Pago", "Lead", "Cita"] } },
+  { "texto": "Hay dos formas: preguntar cada pocos minutos si hay algo nuevo, o que te avisen justo cuando pasa.",
+    "escena": { "tipo": "comparacion", "izq": { "icono": "engranaje", "t": "Polling" }, "der": { "icono": "rayo", "t": "Webhook" }, "ganador": "der" },
+    "chip": { "big": "Polling vs webhook", "small": "preguntar o recibir aviso" } },
+  { "texto": "Un webhook es eso: una URL que recibe un aviso automático en el momento exacto del evento.",
+    "escena": { "tipo": "flujo", "forma": "linea", "nodos": ["Evento", "URL webhook", "Tu flujo"], "iconos": ["moneda", "navegador", "engranaje"] },
+    "chip": { "big": "Webhook", "small": "un aviso al instante" } },
+  { "texto": "Ese aviso trae los datos en JSON: quién compró, qué producto, cuánto pagó y cuándo.",
+    "escena": { "tipo": "capas", "capas": ["Cliente", "Producto", "Monto", "Fecha"] },
+    "chip": { "big": "Datos en JSON", "small": "listos para usar" } },
+  { "texto": "Con eso, n8n o Make disparan todo solos: correo de bienvenida, alta en el CRM y mensaje a tu equipo.",
+    "escena": { "tipo": "flujo", "forma": "arbol", "nodos": ["Webhook", "Correo", "CRM", "Equipo"], "iconos": ["rayo", "chat", "carpeta", "usuarios"] },
+    "chip": { "big": "Todo automático", "small": "sin revisar a mano" } },
+  { "texto": "En mi comunidad de Skool armamos tus primeros webhooks en n8n y Make paso a paso, con plantillas listas. Únete hoy, el link está en la bio.",
+    "escena": { "tipo": "cta" } }
+ ]
+}

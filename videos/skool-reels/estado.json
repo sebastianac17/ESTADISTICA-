@@ -1,5 +1,5 @@
 {
- "siguiente": 1,
+ "siguiente": 3,
  "historial": [
   {
    "id": "0000",
@@ -7,6 +7,20 @@
    "tema": "Qué son las campañas CBO (presupuesto Advantage+ de campaña)",
    "angulo": "dolor",
    "fecha": "2026-12-14 23:35 UTC"
+  },
+  {
+   "id": "0001",
+   "modulo": "Automatizaciones",
+   "tema": "Qué es un webhook",
+   "angulo": "curiosidad",
+   "fecha": "2026-12-15 00:55 UTC"
+  },
+  {
+   "id": "0002",
+   "modulo": "Web",
+   "tema": "Qué es una landing page que convierte",
+   "angulo": "error",
+   "fecha": "2026-12-15 01:42 UTC"
   }
  ]
 }

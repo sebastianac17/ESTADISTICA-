@@ -19,7 +19,7 @@ if [ "$paso" = stills ]; then
 fi
 if [ "$paso" = render ] || [ "$paso" = todo ]; then
   npx remotion render src/index.ts SkoolReel out/raw.mp4 --gl=swangle --concurrency=3 --timeout=300000 --browser-executable=$BR --log=error 2>&1 | grep -v -E 'deserial|PackFile' | tail -5
-  ffmpeg -y -loglevel error -i out/raw.mp4 -i public/mix.wav -map 0:v -map 1:a -c:v libx264 -preset slow -crf 19 -pix_fmt yuv420p -color_range tv -movflags +faststart \
+  ffmpeg -y -loglevel error -i out/raw.mp4 -i public/mix.wav -map 0:v -map 1:a -c:v libx264 -preset slow -crf 17 -pix_fmt yuv420p -color_range tv -movflags +faststart \
     -af "loudnorm=I=-14:TP=-1.5:LRA=11" -c:a aac -b:a 192k -ar 48000 -shortest out/reel_$ID.mp4
   ffmpeg -y -loglevel error -ss 1.2 -i out/reel_$ID.mp4 -frames:v 1 -q:v 3 out/portada_$ID.jpg
   ffprobe -v error -show_entries stream=codec_name,width,height,pix_fmt,r_frame_rate -show_entries format=duration -of compact out/reel_$ID.mp4
