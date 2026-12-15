@@ -67,3 +67,15 @@ En el postproceso de `Video.tsx`: N8AO (oclusión ambiental), Bloom, aberración
 Antes de renderizar, revisa con `stills`:
 - que nada quede por debajo del piso (y < −1.55), salvo entradas de menos de 0,3 s;
 - que nada se corte por los lados.
+
+## Voz con ElevenLabs (opcional, mínimo gasto)
+1. Arma el texto con las líneas del guion, aplicando `pronunciacion`.
+2. Genera con `creative_generate_speech` así:
+   - `model_id` `eleven_flash_v2_5`: es el más barato, unos 310 créditos por 40 s.
+   - `generations_count` 1.
+   - Voz `jTXAEv4RIGK9R4kfx1by` ("Fernanda – Conversacional", colombiana).
+3. Descarga el resultado:
+   - Usa el `fallback_download_url` (storage.googleapis.com) y guárdalo como `public/voz_el.mp3`.
+   - El host elevenlabsusercontent.com está bloqueado.
+4. Guarda los tiempos `words[].start/end` como `[[start,end],…]` en `public/el_words.json`.
+5. Ejecuta `python3 tools/voz_eleven.py && python3 tools/sonido.py` y luego `bash tools/producir.sh render`.
