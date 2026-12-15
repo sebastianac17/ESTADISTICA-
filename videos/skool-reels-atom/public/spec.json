@@ -1,0 +1,19 @@
+{
+ "id": "0005",
+ "formato": "atom",
+ "modulo": "Skills",
+ "tema": "Qué es una skill de Claude",
+ "angulo": "mito",
+ "voz": "eleven:jTXAEv4RIGK9R4kfx1by",
+ "destacar": ["programa", "ingenieros", "Falso.", "carpeta.", "instrucciones", "scripts", "plantillas", "necesita", "una", "sola"],
+ "pronunciacion": { "Claude": "clod", "Skool": "skul", "IA": "i a" },
+ "lineas": [
+  { "texto": "Mucha gente cree que una skill de Claude es un programa complicado que solo hacen los ingenieros.", "toma": "escritorio" },
+  { "texto": "Falso. Una skill es, en esencia, una carpeta.", "toma": "carpeta" },
+  { "texto": "Adentro hay un archivo de instrucciones que le explica a Claude cómo hacer una tarea, paso a paso.", "toma": "rayosx", "marcador": [1, "SKILL.md", "Instrucciones"] },
+  { "texto": "Y si hace falta, scripts y plantillas para que el resultado salga igual cada vez.", "toma": "rayosx2", "marcadores": [[2, "scripts/", "Automatiza"], [3, "plantillas/", "Formato fijo"]] },
+  { "texto": "Claude guarda muchas skills, pero solo abre la que necesita en ese momento.", "toma": "estante" },
+  { "texto": "Así le enseñas tu forma de crear anuncios, informes o propuestas una sola vez.", "toma": "regreso" },
+  { "texto": "En la comunidad Imperio IA, en Skool, aprendes a crear tus propias skills paso a paso. Únete hoy: toca el botón de abajo.", "toma": "cta" }
+ ]
+}

@@ -1,0 +1,6 @@
+node_modules
+out/
+public/*.wav
+public/*.mp3
+public/plate.mp4
+blender/tex/
