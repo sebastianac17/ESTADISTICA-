@@ -1,0 +1,732 @@
+{
+ "voz": "voz.wav",
+ "motor": "silabas",
+ "velocidad": 1.0,
+ "duracion": 36.13,
+ "frases": [
+  {
+   "texto": "¿Sabías que en Bogotá el sol se pone casi a la misma hora todo el año?",
+   "inicio": 0.02,
+   "fin": 3.7,
+   "palabras": [
+    {
+     "w": "¿Sabías",
+     "t": 0.02,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "que",
+     "t": 0.28,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "en",
+     "t": 0.45,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "Bogotá",
+     "t": 0.58,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "el",
+     "t": 1.01,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "sol",
+     "t": 1.14,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "se",
+     "t": 1.27,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "pone",
+     "t": 1.52,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "casi",
+     "t": 1.84,
+     "clave": true,
+     "g": 0
+    },
+    {
+     "w": "a",
+     "t": 2.17,
+     "clave": true,
+     "g": 0
+    },
+    {
+     "w": "la",
+     "t": 2.3,
+     "clave": true,
+     "g": 0
+    },
+    {
+     "w": "misma",
+     "t": 2.43,
+     "clave": true,
+     "g": 0
+    },
+    {
+     "w": "hora",
+     "t": 2.69,
+     "clave": true,
+     "g": 0
+    },
+    {
+     "w": "todo",
+     "t": 3.01,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "el",
+     "t": 3.27,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "año?",
+     "t": 3.4,
+     "clave": false,
+     "g": -1
+    }
+   ]
+  },
+  {
+   "texto": "Está tan cerca del ecuador que el día dura unas 12 horas.",
+   "inicio": 3.86,
+   "fin": 7.59,
+   "palabras": [
+    {
+     "w": "Está",
+     "t": 3.86,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "tan",
+     "t": 4.33,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "cerca",
+     "t": 4.48,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "del",
+     "t": 4.83,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "ecuador",
+     "t": 5.03,
+     "clave": true,
+     "g": 1
+    },
+    {
+     "w": "que",
+     "t": 5.64,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "el",
+     "t": 5.78,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "día",
+     "t": 5.93,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "dura",
+     "t": 6.08,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "unas",
+     "t": 6.38,
+     "clave": true,
+     "g": 2
+    },
+    {
+     "w": "12",
+     "t": 6.7,
+     "clave": true,
+     "g": 2
+    },
+    {
+     "w": "horas.",
+     "t": 7.0,
+     "clave": true,
+     "g": 2
+    }
+   ]
+  },
+  {
+   "texto": "Cada tarde, hacia las 6, la luz se vuelve dorada.",
+   "inicio": 7.6,
+   "fin": 10.15,
+   "palabras": [
+    {
+     "w": "Cada",
+     "t": 7.6,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "tarde,",
+     "t": 7.94,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "hacia",
+     "t": 8.23,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "las",
+     "t": 8.53,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "6,",
+     "t": 8.68,
+     "clave": true,
+     "g": 3
+    },
+    {
+     "w": "la",
+     "t": 8.92,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "luz",
+     "t": 9.07,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "se",
+     "t": 9.22,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "vuelve",
+     "t": 9.37,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "dorada.",
+     "t": 9.66,
+     "clave": true,
+     "g": 4
+    }
+   ]
+  },
+  {
+   "texto": "Y el mejor lugar para verlo es Monserrate.",
+   "inicio": 10.32,
+   "fin": 12.74,
+   "palabras": [
+    {
+     "w": "Y",
+     "t": 10.32,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "el",
+     "t": 10.53,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "mejor",
+     "t": 10.68,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "lugar",
+     "t": 10.97,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "para",
+     "t": 11.34,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "verlo",
+     "t": 11.62,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "es",
+     "t": 11.91,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "Monserrate.",
+     "t": 12.06,
+     "clave": true,
+     "g": 5
+    }
+   ]
+  },
+  {
+   "texto": "Su cima está a 3.152 metros, más de 500 por encima de la ciudad.",
+   "inicio": 12.91,
+   "fin": 18.12,
+   "palabras": [
+    {
+     "w": "Su",
+     "t": 12.91,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "cima",
+     "t": 13.13,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "está",
+     "t": 13.49,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "a",
+     "t": 13.87,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "3.152",
+     "t": 14.02,
+     "clave": true,
+     "g": 6
+    },
+    {
+     "w": "metros,",
+     "t": 15.35,
+     "clave": true,
+     "g": 6
+    },
+    {
+     "w": "más",
+     "t": 15.7,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "de",
+     "t": 16.11,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "500",
+     "t": 16.27,
+     "clave": true,
+     "g": 7
+    },
+    {
+     "w": "por",
+     "t": 16.79,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "encima",
+     "t": 17.02,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "de",
+     "t": 17.48,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "la",
+     "t": 17.63,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "ciudad.",
+     "t": 17.79,
+     "clave": false,
+     "g": -1
+    }
+   ]
+  },
+  {
+   "texto": "Subes en funicular o en teleférico en pocos minutos.",
+   "inicio": 18.28,
+   "fin": 21.42,
+   "palabras": [
+    {
+     "w": "Subes",
+     "t": 18.28,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "en",
+     "t": 18.61,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "funicular",
+     "t": 18.75,
+     "clave": true,
+     "g": 8
+    },
+    {
+     "w": "o",
+     "t": 19.34,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "en",
+     "t": 19.57,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "teleférico",
+     "t": 19.72,
+     "clave": true,
+     "g": 9
+    },
+    {
+     "w": "en",
+     "t": 20.44,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "pocos",
+     "t": 20.66,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "minutos.",
+     "t": 20.93,
+     "clave": false,
+     "g": -1
+    }
+   ]
+  },
+  {
+   "texto": "Desde arriba ves toda la ciudad encenderse poco a poco.",
+   "inicio": 21.57,
+   "fin": 24.64,
+   "palabras": [
+    {
+     "w": "Desde",
+     "t": 21.57,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "arriba",
+     "t": 21.9,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "ves",
+     "t": 22.29,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "toda",
+     "t": 22.54,
+     "clave": true,
+     "g": 10
+    },
+    {
+     "w": "la",
+     "t": 22.8,
+     "clave": true,
+     "g": 10
+    },
+    {
+     "w": "ciudad",
+     "t": 22.93,
+     "clave": true,
+     "g": 10
+    },
+    {
+     "w": "encenderse",
+     "t": 23.2,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "poco",
+     "t": 23.73,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "a",
+     "t": 24.05,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "poco.",
+     "t": 24.28,
+     "clave": false,
+     "g": -1
+    }
+   ]
+  },
+  {
+   "texto": "Son casi 8 millones de personas bajo las montañas.",
+   "inicio": 24.8,
+   "fin": 28.09,
+   "palabras": [
+    {
+     "w": "Son",
+     "t": 24.8,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "casi",
+     "t": 25.08,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "8",
+     "t": 25.4,
+     "clave": true,
+     "g": 11
+    },
+    {
+     "w": "millones",
+     "t": 25.87,
+     "clave": true,
+     "g": 11
+    },
+    {
+     "w": "de",
+     "t": 26.36,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "personas",
+     "t": 26.56,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "bajo",
+     "t": 27.05,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "las",
+     "t": 27.38,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "montañas.",
+     "t": 27.54,
+     "clave": false,
+     "g": -1
+    }
+   ]
+  },
+  {
+   "texto": "Llega a las 5 y media y lleva chaqueta: arriba hace frío.",
+   "inicio": 28.25,
+   "fin": 31.46,
+   "palabras": [
+    {
+     "w": "Llega",
+     "t": 28.25,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "a",
+     "t": 28.58,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "las",
+     "t": 28.72,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "5",
+     "t": 28.85,
+     "clave": true,
+     "g": 12
+    },
+    {
+     "w": "y",
+     "t": 29.15,
+     "clave": true,
+     "g": 12
+    },
+    {
+     "w": "media",
+     "t": 29.29,
+     "clave": true,
+     "g": 12
+    },
+    {
+     "w": "y",
+     "t": 29.56,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "lleva",
+     "t": 29.69,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "chaqueta:",
+     "t": 30.03,
+     "clave": true,
+     "g": 13
+    },
+    {
+     "w": "arriba",
+     "t": 30.61,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "hace",
+     "t": 31.02,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "frío.",
+     "t": 31.29,
+     "clave": false,
+     "g": -1
+    }
+   ]
+  },
+  {
+   "texto": "Guarda este reel para tu próximo atardecer en Bogotá.",
+   "inicio": 31.63,
+   "fin": 34.65,
+   "palabras": [
+    {
+     "w": "Guarda",
+     "t": 31.63,
+     "clave": true,
+     "g": 14
+    },
+    {
+     "w": "este",
+     "t": 31.97,
+     "clave": true,
+     "g": 14
+    },
+    {
+     "w": "reel",
+     "t": 32.26,
+     "clave": true,
+     "g": 14
+    },
+    {
+     "w": "para",
+     "t": 32.39,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "tu",
+     "t": 32.75,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "próximo",
+     "t": 32.98,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "atardecer",
+     "t": 33.43,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "en",
+     "t": 34.02,
+     "clave": false,
+     "g": -1
+    },
+    {
+     "w": "Bogotá.",
+     "t": 34.15,
+     "clave": false,
+     "g": -1
+    }
+   ]
+  }
+ ]
+}
