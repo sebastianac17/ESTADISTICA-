@@ -224,6 +224,7 @@ elif ESTILO == "tipo":      # 5) TIPOGRAFÍA CINÉTICA 3D: las palabras son el e
     palabra("TU CREATIVO", (6 - 0.2, 2.4, 1.6), 0.4, na, wt(11)); palabra("Y DECIDE", (6 + 0.3, 3.6, 1.0), 0.36, bl, wt(13))
     palabra("A QUIÉN", (6, 4.8, 1.4), 0.5, az, wt(15))
     # plano 3 (x=12): "1 ANUNCIO" ... "NO ALCANZA"
+    palabra("POR ESO,", (12, 0, 2.05), 0.3, na, wt(18))
     palabra("1 ANUNCIO", (12, 0, 1.55), 0.46, bl, wt(20)); palabra("NO", (12, 0, 1.05), 0.5, ro, wt(23), Vector((0, -2, 0))); palabra("ALCANZA", (12, 0, 0.58), 0.5, ro, wt(24), Vector((0, -2, 0)))
     LG = Vector((18, 0, 1.2)); lg = logo(LG, bl, az, 0.5, 0.08, 0.012); golpe(lg, C3 + 0.1, Vector((0, -1.5, 0)), 0.0)
     a = camara("c1", 0, 35, 4.0); mov(a, 0, (0.6, -4.6, 1.7), Vector((0, 0, 1.35))); mov(a, C1, (-0.3, -3.9, 1.3), Vector((0, 0, 1.2)))
